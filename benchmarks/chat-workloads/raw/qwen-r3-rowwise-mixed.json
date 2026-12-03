@@ -1,0 +1,672 @@
+{
+  "elapsed_seconds": 4.9757347498089075,
+  "completed": 2,
+  "rejected": 0,
+  "errors": 0,
+  "timeouts": 0,
+  "completed_requests_per_second": 0.4019506867959169,
+  "usage_verified_requests": 2,
+  "usage_missing_requests": 0,
+  "completed_tokens_per_second": 25.72484395493868,
+  "latency_ms": {
+    "headers": {
+      "count": 2,
+      "mean": 1.872125081717968,
+      "p50": 1.7233751714229584,
+      "p95": 2.0208749920129776,
+      "p99": 2.0208749920129776
+    },
+    "first_content": {
+      "count": 2,
+      "mean": 395.78018756583333,
+      "p50": 330.4498749785125,
+      "p95": 461.11050015315413,
+      "p99": 461.11050015315413
+    },
+    "completion": {
+      "count": 2,
+      "mean": 4958.091125125065,
+      "p50": 4941.124917007983,
+      "p95": 4975.057333242148,
+      "p99": 4975.057333242148
+    }
+  },
+  "content_delta_gap_ms": {
+    "count": 126,
+    "mean": 72.41554431144208,
+    "p50": 64.72816690802574,
+    "p95": 141.0974166356027,
+    "p99": 324.2306252941489
+  },
+  "samples": [
+    {
+      "index": 0,
+      "status": "completed",
+      "http_status": 200,
+      "message": null,
+      "usage": {
+        "prompt_tokens": 49,
+        "completion_tokens": 64,
+        "total_tokens": 113
+      },
+      "usage_status": "verified",
+      "content_deltas": 64,
+      "finish_reason": "length",
+      "timings_ms": {
+        "headers": 1.7233751714229584,
+        "first_content": 330.4498749785125,
+        "completion": 4941.124917007983,
+        "content_delta_gaps": [
+          67.07641715183854,
+          63.681083265691996,
+          141.0974166356027,
+          62.17712536454201,
+          61.25333299860358,
+          62.018292024731636,
+          61.61441560834646,
+          62.20325035974383,
+          62.20716703683138,
+          62.112999614328146,
+          63.083375338464975,
+          62.379082664847374,
+          62.28333432227373,
+          63.27208271250129,
+          62.05479195341468,
+          62.56829109042883,
+          65.05599990487099,
+          62.958292197436094,
+          63.11229197308421,
+          62.987708020955324,
+          63.228792045265436,
+          62.63520801439881,
+          63.07912478223443,
+          63.71875014156103,
+          63.66708315908909,
+          65.20241685211658,
+          70.7077500410378,
+          65.87175000458956,
+          65.18458295613527,
+          64.09887503832579,
+          64.76225005462766,
+          63.798208720982075,
+          65.79375034198165,
+          64.9012909270823,
+          66.3984171114862,
+          185.3387076407671,
+          324.2306252941489,
+          166.79624980315566,
+          66.44154200330377,
+          66.578249912709,
+          68.09725007042289,
+          72.37941725179553,
+          67.49608274549246,
+          67.25179217755795,
+          65.00479066744447,
+          64.70704218372703,
+          63.5642078705132,
+          65.51654217764735,
+          65.21037500351667,
+          64.24783309921622,
+          64.22187481075525,
+          64.21441724523902,
+          65.46666705980897,
+          65.76695758849382,
+          69.24275029450655,
+          69.54866694286466,
+          66.81641610339284,
+          65.73541695252061,
+          65.88974967598915,
+          64.72441740334034,
+          65.88091561570764,
+          67.7994592115283,
+          34.101208206266165
+        ]
+      },
+      "stream_metadata": {
+        "created_policy": "stable",
+        "first_created": 1796303160,
+        "last_created": 1796303160,
+        "created_changes": 0
+      },
+      "request_id": "8904a1f4bd6a4d35b05cc25721e0c55e",
+      "elapsed_ms": 4941.397916991264,
+      "case": "code",
+      "text": "Certainly! Below is a Python function that takes a list of numbers as input and returns the largest number in the list. It also includes an empty list check to ensure the function works correctly with an empty list.\n\n```python\ndef find_largest_number(numbers):\n    \"\"\"\n    Finds the largest number in a list of numbers",
+      "reference_match": {
+        "text": true,
+        "usage": true,
+        "finish_reason": true
+      }
+    },
+    {
+      "index": 1,
+      "status": "completed",
+      "http_status": 200,
+      "message": null,
+      "usage": {
+        "prompt_tokens": 47,
+        "completion_tokens": 64,
+        "total_tokens": 111
+      },
+      "usage_status": "verified",
+      "content_deltas": 64,
+      "finish_reason": "length",
+      "timings_ms": {
+        "headers": 2.0208749920129776,
+        "first_content": 461.11050015315413,
+        "completion": 4975.057333242148,
+        "content_delta_gaps": [
+          141.0941667854786,
+          62.16791644692421,
+          61.26274960115552,
+          62.02083406969905,
+          61.57774990424514,
+          62.21825024113059,
+          62.19887500628829,
+          62.14020773768425,
+          63.07233311235905,
+          62.368959188461304,
+          62.31533270329237,
+          63.243750017136335,
+          62.05208320170641,
+          62.57162522524595,
+          65.05158357322216,
+          62.970166094601154,
+          63.10766702517867,
+          62.993249855935574,
+          63.22120828554034,
+          62.63595912605524,
+          63.095124904066324,
+          63.715582713484764,
+          63.63258324563503,
+          65.22004213184118,
+          70.7159168086946,
+          65.89695811271667,
+          65.16125006601214,
+          64.09008288756013,
+          64.76012477651238,
+          63.80745908245444,
+          65.7890411093831,
+          64.8910840973258,
+          66.406040918082,
+          185.3651669807732,
+          324.25770815461874,
+          166.75362503156066,
+          66.44095899537206,
+          66.56362488865852,
+          68.11229093000293,
+          72.38129200413823,
+          67.51354178413749,
+          67.22166622057557,
+          65.00404188409448,
+          64.7129169665277,
+          63.560625072568655,
+          65.4971250332892,
+          65.22737490013242,
+          64.25829092040658,
+          64.20862535014749,
+          64.22041682526469,
+          65.47974981367588,
+          65.77870808541775,
+          69.22558415681124,
+          69.53558279201388,
+          66.81341724470258,
+          65.73866587132215,
+          65.88679226115346,
+          64.72816690802574,
+          65.88791590183973,
+          67.77666695415974,
+          34.1451670974493,
+          33.68962509557605,
+          0.39266562089324
+        ]
+      },
+      "stream_metadata": {
+        "created_policy": "stable",
+        "first_created": 1796303160,
+        "last_created": 1796303160,
+        "created_changes": 0
+      },
+      "request_id": "7ebf854164954ca59925177a9f78b225",
+      "elapsed_ms": 4975.3248752094805,
+      "case": "explanation",
+      "text": "RAM (Random Access Memory) and disk storage are two different types of storage devices that are used in computers, but they serve different purposes and have different characteristics.\n\nRAM, or Random Access Memory, is a type of memory that is used to store data temporarily while a program is running. It is a volatile memory, which",
+      "reference_match": {
+        "text": true,
+        "usage": true,
+        "finish_reason": true
+      }
+    }
+  ],
+  "workload": "mixed",
+  "arrival": null,
+  "observations": [
+    {
+      "elapsed_ms": 1.4720000326633453,
+      "active": 0,
+      "queued": 0,
+      "reserved_tokens": 0,
+      "used_tokens": 0,
+      "kv_tensor_bytes": 0
+    },
+    {
+      "elapsed_ms": 104.3124170973897,
+      "active": 2,
+      "queued": 0,
+      "reserved_tokens": 224,
+      "used_tokens": 32,
+      "kv_tensor_bytes": 786432
+    },
+    {
+      "elapsed_ms": 206.517499871552,
+      "active": 2,
+      "queued": 0,
+      "reserved_tokens": 224,
+      "used_tokens": 32,
+      "kv_tensor_bytes": 786432
+    },
+    {
+      "elapsed_ms": 308.9849171228707,
+      "active": 2,
+      "queued": 0,
+      "reserved_tokens": 224,
+      "used_tokens": 64,
+      "kv_tensor_bytes": 1572864
+    },
+    {
+      "elapsed_ms": 411.75912506878376,
+      "active": 2,
+      "queued": 0,
+      "reserved_tokens": 224,
+      "used_tokens": 98,
+      "kv_tensor_bytes": 2408448
+    },
+    {
+      "elapsed_ms": 542.4457918852568,
+      "active": 2,
+      "queued": 0,
+      "reserved_tokens": 224,
+      "used_tokens": 100,
+      "kv_tensor_bytes": 2457600
+    },
+    {
+      "elapsed_ms": 645.3950838185847,
+      "active": 2,
+      "queued": 0,
+      "reserved_tokens": 224,
+      "used_tokens": 102,
+      "kv_tensor_bytes": 2506752
+    },
+    {
+      "elapsed_ms": 748.0838750489056,
+      "active": 2,
+      "queued": 0,
+      "reserved_tokens": 224,
+      "used_tokens": 106,
+      "kv_tensor_bytes": 2605056
+    },
+    {
+      "elapsed_ms": 850.3877501934767,
+      "active": 2,
+      "queued": 0,
+      "reserved_tokens": 224,
+      "used_tokens": 110,
+      "kv_tensor_bytes": 2703360
+    },
+    {
+      "elapsed_ms": 953.1262498348951,
+      "active": 2,
+      "queued": 0,
+      "reserved_tokens": 224,
+      "used_tokens": 112,
+      "kv_tensor_bytes": 2752512
+    },
+    {
+      "elapsed_ms": 1055.9760839678347,
+      "active": 2,
+      "queued": 0,
+      "reserved_tokens": 224,
+      "used_tokens": 116,
+      "kv_tensor_bytes": 2850816
+    },
+    {
+      "elapsed_ms": 1159.0543338097632,
+      "active": 2,
+      "queued": 0,
+      "reserved_tokens": 224,
+      "used_tokens": 118,
+      "kv_tensor_bytes": 2899968
+    },
+    {
+      "elapsed_ms": 1262.010458856821,
+      "active": 2,
+      "queued": 0,
+      "reserved_tokens": 224,
+      "used_tokens": 122,
+      "kv_tensor_bytes": 2998272
+    },
+    {
+      "elapsed_ms": 1364.9134170264006,
+      "active": 2,
+      "queued": 0,
+      "reserved_tokens": 224,
+      "used_tokens": 126,
+      "kv_tensor_bytes": 3096576
+    },
+    {
+      "elapsed_ms": 1468.0645419284701,
+      "active": 2,
+      "queued": 0,
+      "reserved_tokens": 224,
+      "used_tokens": 128,
+      "kv_tensor_bytes": 3145728
+    },
+    {
+      "elapsed_ms": 1570.7175419665873,
+      "active": 2,
+      "queued": 0,
+      "reserved_tokens": 224,
+      "used_tokens": 132,
+      "kv_tensor_bytes": 3244032
+    },
+    {
+      "elapsed_ms": 1672.7938749827445,
+      "active": 2,
+      "queued": 0,
+      "reserved_tokens": 224,
+      "used_tokens": 136,
+      "kv_tensor_bytes": 3342336
+    },
+    {
+      "elapsed_ms": 1775.8461250923574,
+      "active": 2,
+      "queued": 0,
+      "reserved_tokens": 224,
+      "used_tokens": 138,
+      "kv_tensor_bytes": 3391488
+    },
+    {
+      "elapsed_ms": 1878.7332088686526,
+      "active": 2,
+      "queued": 0,
+      "reserved_tokens": 224,
+      "used_tokens": 142,
+      "kv_tensor_bytes": 3489792
+    },
+    {
+      "elapsed_ms": 1981.1165421269834,
+      "active": 2,
+      "queued": 0,
+      "reserved_tokens": 224,
+      "used_tokens": 144,
+      "kv_tensor_bytes": 3538944
+    },
+    {
+      "elapsed_ms": 2084.188874810934,
+      "active": 2,
+      "queued": 0,
+      "reserved_tokens": 224,
+      "used_tokens": 148,
+      "kv_tensor_bytes": 3637248
+    },
+    {
+      "elapsed_ms": 2185.3896249085665,
+      "active": 2,
+      "queued": 0,
+      "reserved_tokens": 224,
+      "used_tokens": 152,
+      "kv_tensor_bytes": 3735552
+    },
+    {
+      "elapsed_ms": 2288.1804588250816,
+      "active": 2,
+      "queued": 0,
+      "reserved_tokens": 224,
+      "used_tokens": 154,
+      "kv_tensor_bytes": 3784704
+    },
+    {
+      "elapsed_ms": 2390.914666932076,
+      "active": 2,
+      "queued": 0,
+      "reserved_tokens": 224,
+      "used_tokens": 158,
+      "kv_tensor_bytes": 3883008
+    },
+    {
+      "elapsed_ms": 2494.2498337477446,
+      "active": 2,
+      "queued": 0,
+      "reserved_tokens": 224,
+      "used_tokens": 160,
+      "kv_tensor_bytes": 3932160
+    },
+    {
+      "elapsed_ms": 2596.8811251223087,
+      "active": 2,
+      "queued": 0,
+      "reserved_tokens": 224,
+      "used_tokens": 164,
+      "kv_tensor_bytes": 4030464
+    },
+    {
+      "elapsed_ms": 2727.8072088956833,
+      "active": 2,
+      "queued": 0,
+      "reserved_tokens": 224,
+      "used_tokens": 166,
+      "kv_tensor_bytes": 4079616
+    },
+    {
+      "elapsed_ms": 2830.481917131692,
+      "active": 2,
+      "queued": 0,
+      "reserved_tokens": 224,
+      "used_tokens": 168,
+      "kv_tensor_bytes": 4128768
+    },
+    {
+      "elapsed_ms": 3007.6166670769453,
+      "active": 2,
+      "queued": 0,
+      "reserved_tokens": 224,
+      "used_tokens": 168,
+      "kv_tensor_bytes": 4128768
+    },
+    {
+      "elapsed_ms": 3141.207791864872,
+      "active": 2,
+      "queued": 0,
+      "reserved_tokens": 224,
+      "used_tokens": 168,
+      "kv_tensor_bytes": 4128768
+    },
+    {
+      "elapsed_ms": 3260.0696249864995,
+      "active": 2,
+      "queued": 0,
+      "reserved_tokens": 224,
+      "used_tokens": 170,
+      "kv_tensor_bytes": 4177920
+    },
+    {
+      "elapsed_ms": 3363.0814999341965,
+      "active": 2,
+      "queued": 0,
+      "reserved_tokens": 224,
+      "used_tokens": 172,
+      "kv_tensor_bytes": 4227072
+    },
+    {
+      "elapsed_ms": 3465.9244171343744,
+      "active": 2,
+      "queued": 0,
+      "reserved_tokens": 224,
+      "used_tokens": 176,
+      "kv_tensor_bytes": 4325376
+    },
+    {
+      "elapsed_ms": 3568.8993339426816,
+      "active": 2,
+      "queued": 0,
+      "reserved_tokens": 224,
+      "used_tokens": 178,
+      "kv_tensor_bytes": 4374528
+    },
+    {
+      "elapsed_ms": 3671.9870842061937,
+      "active": 2,
+      "queued": 0,
+      "reserved_tokens": 224,
+      "used_tokens": 182,
+      "kv_tensor_bytes": 4472832
+    },
+    {
+      "elapsed_ms": 3775.343167129904,
+      "active": 2,
+      "queued": 0,
+      "reserved_tokens": 224,
+      "used_tokens": 184,
+      "kv_tensor_bytes": 4521984
+    },
+    {
+      "elapsed_ms": 3878.010875079781,
+      "active": 2,
+      "queued": 0,
+      "reserved_tokens": 224,
+      "used_tokens": 188,
+      "kv_tensor_bytes": 4620288
+    },
+    {
+      "elapsed_ms": 3980.5551669560373,
+      "active": 2,
+      "queued": 0,
+      "reserved_tokens": 224,
+      "used_tokens": 190,
+      "kv_tensor_bytes": 4669440
+    },
+    {
+      "elapsed_ms": 4083.3175419829786,
+      "active": 2,
+      "queued": 0,
+      "reserved_tokens": 224,
+      "used_tokens": 194,
+      "kv_tensor_bytes": 4767744
+    },
+    {
+      "elapsed_ms": 4186.10354186967,
+      "active": 2,
+      "queued": 0,
+      "reserved_tokens": 224,
+      "used_tokens": 198,
+      "kv_tensor_bytes": 4866048
+    },
+    {
+      "elapsed_ms": 4289.788625203073,
+      "active": 2,
+      "queued": 0,
+      "reserved_tokens": 224,
+      "used_tokens": 200,
+      "kv_tensor_bytes": 4915200
+    },
+    {
+      "elapsed_ms": 4392.60783419013,
+      "active": 2,
+      "queued": 0,
+      "reserved_tokens": 224,
+      "used_tokens": 204,
+      "kv_tensor_bytes": 5013504
+    },
+    {
+      "elapsed_ms": 4495.738124940544,
+      "active": 2,
+      "queued": 0,
+      "reserved_tokens": 224,
+      "used_tokens": 206,
+      "kv_tensor_bytes": 5062656
+    },
+    {
+      "elapsed_ms": 4598.522041924298,
+      "active": 2,
+      "queued": 0,
+      "reserved_tokens": 224,
+      "used_tokens": 210,
+      "kv_tensor_bytes": 5160960
+    },
+    {
+      "elapsed_ms": 4701.709291897714,
+      "active": 2,
+      "queued": 0,
+      "reserved_tokens": 224,
+      "used_tokens": 212,
+      "kv_tensor_bytes": 5210112
+    },
+    {
+      "elapsed_ms": 4804.441750049591,
+      "active": 2,
+      "queued": 0,
+      "reserved_tokens": 224,
+      "used_tokens": 216,
+      "kv_tensor_bytes": 5308416
+    },
+    {
+      "elapsed_ms": 4906.973458826542,
+      "active": 2,
+      "queued": 0,
+      "reserved_tokens": 224,
+      "used_tokens": 218,
+      "kv_tensor_bytes": 5357568
+    }
+  ],
+  "executor_before": {
+    "backend": "transformers",
+    "device": "cpu",
+    "dtype": "float32",
+    "tokenization": "model",
+    "context_limit": 32768,
+    "model": "qwen2",
+    "parameter_bytes": 1976131072,
+    "kv_tensor_bytes_after_last_step": 0,
+    "tensor_batching": true,
+    "rowwise_decode": true,
+    "rowwise_decode_linear_calls": 169,
+    "attention_implementation": "sdpa",
+    "forward_calls": 135,
+    "batched_forward_calls": 2,
+    "max_forward_batch_size": 2
+  },
+  "executor_after": {
+    "backend": "transformers",
+    "device": "cpu",
+    "dtype": "float32",
+    "tokenization": "model",
+    "context_limit": 32768,
+    "model": "qwen2",
+    "parameter_bytes": 1976131072,
+    "kv_tensor_bytes_after_last_step": 0,
+    "tensor_batching": true,
+    "rowwise_decode": true,
+    "rowwise_decode_linear_calls": 10478,
+    "attention_implementation": "sdpa",
+    "forward_calls": 204,
+    "batched_forward_calls": 64,
+    "max_forward_batch_size": 2
+  },
+  "model": "qwen",
+  "variant": "rowwise",
+  "repetition": 3,
+  "final": {
+    "active": 0,
+    "queued": 0,
+    "reserved_tokens": 0,
+    "used_tokens": 0,
+    "kv_tensor_bytes": 0
+  },
+  "readiness_rss_bytes": 481509376,
+  "post_run_rss_bytes": 2415230976,
+  "host_load": [
+    2.19287109375,
+    2.24560546875,
+    2.60400390625
+  ]
+}

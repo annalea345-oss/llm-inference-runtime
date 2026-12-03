@@ -1,0 +1,669 @@
+{
+  "elapsed_seconds": 4.667452834080905,
+  "completed": 2,
+  "rejected": 0,
+  "errors": 0,
+  "timeouts": 0,
+  "completed_requests_per_second": 0.4284992416841062,
+  "usage_verified_requests": 2,
+  "usage_missing_requests": 0,
+  "completed_tokens_per_second": 27.423951467782796,
+  "latency_ms": {
+    "headers": {
+      "count": 2,
+      "mean": 1.3437706511467695,
+      "p50": 1.2771664187312126,
+      "p95": 1.4103748835623264,
+      "p99": 1.4103748835623264
+    },
+    "first_content": {
+      "count": 2,
+      "mean": 292.41293761879206,
+      "p50": 226.92233324050903,
+      "p95": 357.9035419970751,
+      "p99": 357.9035419970751
+    },
+    "completion": {
+      "count": 2,
+      "mean": 3532.537604216486,
+      "p50": 2398.1001670472324,
+      "p95": 4666.97504138574,
+      "p99": 4666.97504138574
+    }
+  },
+  "content_delta_gap_ms": {
+    "count": 126,
+    "mean": 51.429072742365186,
+    "p50": 39.492249954491854,
+    "p95": 71.23804185539484,
+    "p99": 128.84583277627826
+  },
+  "samples": [
+    {
+      "index": 0,
+      "status": "completed",
+      "http_status": 200,
+      "message": null,
+      "usage": {
+        "prompt_tokens": 57,
+        "completion_tokens": 96,
+        "total_tokens": 153
+      },
+      "usage_status": "verified",
+      "content_deltas": 96,
+      "finish_reason": "length",
+      "timings_ms": {
+        "headers": 1.2771664187312126,
+        "first_content": 226.92233324050903,
+        "completion": 4666.97504138574,
+        "content_delta_gaps": [
+          34.538375213742256,
+          131.53854198753834,
+          128.84583277627826,
+          64.46545803919435,
+          65.02112513408065,
+          64.0501668676734,
+          66.29129173234105,
+          65.12737507000566,
+          77.39783311262727,
+          72.57449999451637,
+          71.23804185539484,
+          69.66287503018975,
+          69.13929106667638,
+          68.27766727656126,
+          65.09716669097543,
+          64.46087500080466,
+          65.57458313181996,
+          66.86395779252052,
+          66.59637531265616,
+          65.82599971443415,
+          66.51241704821587,
+          64.04129229485989,
+          68.27562488615513,
+          67.65683274716139,
+          68.15737532451749,
+          68.55679210275412,
+          65.29866578057408,
+          65.58587495237589,
+          65.3091249987483,
+          63.4385421872139,
+          65.73699973523617,
+          63.232542015612125,
+          63.67783294990659,
+          65.90654235333204,
+          35.53254064172506,
+          35.04754230380058,
+          34.81849981471896,
+          34.51237501576543,
+          34.42949987947941,
+          34.67929223552346,
+          34.831915982067585,
+          33.85533392429352,
+          34.524125047028065,
+          33.829416148364544,
+          34.15274992585182,
+          34.52045889571309,
+          34.00745801627636,
+          34.04662478715181,
+          34.4975832849741,
+          34.05675012618303,
+          33.80541689693928,
+          34.33712478727102,
+          33.85766688734293,
+          33.86370837688446,
+          34.4005418010056,
+          34.00225006043911,
+          33.9064160361886,
+          35.333334002643824,
+          39.492249954491854,
+          35.129208117723465,
+          35.0189576856792,
+          34.111167304217815,
+          34.220166970044374,
+          34.36349984258413,
+          34.4710829667747,
+          34.08650029450655,
+          35.14554165303707,
+          36.255833227187395,
+          37.51429170370102,
+          34.81200011447072,
+          34.27808312699199,
+          34.46133295074105,
+          35.25083418935537,
+          34.192000050097704,
+          35.3207909502089,
+          34.43641681224108,
+          34.351833164691925,
+          35.03054194152355,
+          34.01304176077247,
+          34.26279127597809,
+          34.28154205903411,
+          34.28999986499548,
+          33.88195810839534,
+          34.24479207023978,
+          34.46899959817529,
+          34.153958316892385,
+          34.27541675046086,
+          34.03083328157663,
+          33.96341670304537,
+          34.12083303555846,
+          34.22166686505079,
+          33.89633307233453,
+          36.15162521600723,
+          34.53295910730958,
+          0.40954072028398514
+        ]
+      },
+      "stream_metadata": {
+        "created_policy": "stable",
+        "first_created": 1796303171,
+        "last_created": 1796303171,
+        "created_changes": 0
+      },
+      "request_id": "ed7db00b129244e283522abab687d74d",
+      "elapsed_ms": 4667.2468753531575,
+      "case": "long_first",
+      "text": "Loading a webpage involves several steps that occur in sequence, from the moment you enter your address bar to the moment you see the page. Here are eight key steps with brief explanations:\n\n1. **Opening the Browser**: When you start browsing, the browser opens a new window or tab in your web browser. This window is typically located at the top of your screen and is usually named \"Your Browser\" or \"Your Web Browser.\"\n\n2. **Navigating to the Page**: Once",
+      "reference_match": {
+        "text": true,
+        "usage": true,
+        "finish_reason": true
+      }
+    },
+    {
+      "index": 1,
+      "status": "completed",
+      "http_status": 200,
+      "message": null,
+      "usage": {
+        "prompt_tokens": 40,
+        "completion_tokens": 32,
+        "total_tokens": 72
+      },
+      "usage_status": "verified",
+      "content_deltas": 32,
+      "finish_reason": "length",
+      "timings_ms": {
+        "headers": 1.4103748835623264,
+        "first_content": 357.9035419970751,
+        "completion": 2398.1001670472324,
+        "content_delta_gaps": [
+          64.99879201874137,
+          64.05233265832067,
+          66.29329221323133,
+          65.13408292084932,
+          77.40908302366734,
+          72.5920838303864,
+          71.21354108676314,
+          69.66645922511816,
+          69.16979094967246,
+          68.23562504723668,
+          65.08345901966095,
+          64.4664578139782,
+          65.58370823040605,
+          66.86099991202354,
+          66.60549994558096,
+          65.82420878112316,
+          66.50370825082064,
+          64.04220778495073,
+          68.27858416363597,
+          67.65479082241654,
+          68.15308425575495,
+          68.55216575786471,
+          65.30104205012321,
+          65.6062918715179,
+          65.28170825913548,
+          63.443999737501144,
+          65.74400002136827,
+          63.22716735303402,
+          63.67970770224929,
+          65.91287534683943,
+          35.52795760333538
+        ]
+      },
+      "stream_metadata": {
+        "created_policy": "stable",
+        "first_created": 1796303171,
+        "last_created": 1796303171,
+        "created_changes": 0
+      },
+      "request_id": "59c828238d304a79af2cc0136ffd96e7",
+      "elapsed_ms": 2398.398124612868,
+      "case": "short_late",
+      "text": "DNS stands for Domain Name System, which is a system used to map domain names to IP addresses. It allows users to access websites and other online resources by using",
+      "reference_match": {
+        "text": true,
+        "usage": true,
+        "finish_reason": true
+      }
+    }
+  ],
+  "workload": "staggered",
+  "arrival": {
+    "first_content_observed": true,
+    "first_completed_before_submit": false,
+    "active_before_submit": 1,
+    "second_submit_offset_ms": 228.59708406031132
+  },
+  "observations": [
+    {
+      "elapsed_ms": 0.9949589148163795,
+      "active": 0,
+      "queued": 0,
+      "reserved_tokens": 0,
+      "used_tokens": 0,
+      "kv_tensor_bytes": 0
+    },
+    {
+      "elapsed_ms": 103.36679173633456,
+      "active": 1,
+      "queued": 0,
+      "reserved_tokens": 153,
+      "used_tokens": 32,
+      "kv_tensor_bytes": 786432
+    },
+    {
+      "elapsed_ms": 206.27045910805464,
+      "active": 1,
+      "queued": 0,
+      "reserved_tokens": 153,
+      "used_tokens": 57,
+      "kv_tensor_bytes": 1400832
+    },
+    {
+      "elapsed_ms": 308.79908381029963,
+      "active": 2,
+      "queued": 0,
+      "reserved_tokens": 225,
+      "used_tokens": 59,
+      "kv_tensor_bytes": 1449984
+    },
+    {
+      "elapsed_ms": 411.4571250975132,
+      "active": 2,
+      "queued": 0,
+      "reserved_tokens": 225,
+      "used_tokens": 91,
+      "kv_tensor_bytes": 2236416
+    },
+    {
+      "elapsed_ms": 514.1237918287516,
+      "active": 2,
+      "queued": 0,
+      "reserved_tokens": 225,
+      "used_tokens": 91,
+      "kv_tensor_bytes": 2236416
+    },
+    {
+      "elapsed_ms": 616.7924590408802,
+      "active": 2,
+      "queued": 0,
+      "reserved_tokens": 225,
+      "used_tokens": 103,
+      "kv_tensor_bytes": 2531328
+    },
+    {
+      "elapsed_ms": 718.0360839702189,
+      "active": 2,
+      "queued": 0,
+      "reserved_tokens": 225,
+      "used_tokens": 107,
+      "kv_tensor_bytes": 2629632
+    },
+    {
+      "elapsed_ms": 820.9575000219047,
+      "active": 2,
+      "queued": 0,
+      "reserved_tokens": 225,
+      "used_tokens": 109,
+      "kv_tensor_bytes": 2678784
+    },
+    {
+      "elapsed_ms": 923.4491670504212,
+      "active": 2,
+      "queued": 0,
+      "reserved_tokens": 225,
+      "used_tokens": 111,
+      "kv_tensor_bytes": 2727936
+    },
+    {
+      "elapsed_ms": 1026.4785839244723,
+      "active": 2,
+      "queued": 0,
+      "reserved_tokens": 225,
+      "used_tokens": 115,
+      "kv_tensor_bytes": 2826240
+    },
+    {
+      "elapsed_ms": 1130.9349588118494,
+      "active": 2,
+      "queued": 0,
+      "reserved_tokens": 225,
+      "used_tokens": 117,
+      "kv_tensor_bytes": 2875392
+    },
+    {
+      "elapsed_ms": 1233.709666877985,
+      "active": 2,
+      "queued": 0,
+      "reserved_tokens": 225,
+      "used_tokens": 121,
+      "kv_tensor_bytes": 2973696
+    },
+    {
+      "elapsed_ms": 1336.88212512061,
+      "active": 2,
+      "queued": 0,
+      "reserved_tokens": 225,
+      "used_tokens": 123,
+      "kv_tensor_bytes": 3022848
+    },
+    {
+      "elapsed_ms": 1439.5719170570374,
+      "active": 2,
+      "queued": 0,
+      "reserved_tokens": 225,
+      "used_tokens": 127,
+      "kv_tensor_bytes": 3121152
+    },
+    {
+      "elapsed_ms": 1541.7858338914812,
+      "active": 2,
+      "queued": 0,
+      "reserved_tokens": 225,
+      "used_tokens": 131,
+      "kv_tensor_bytes": 3219456
+    },
+    {
+      "elapsed_ms": 1644.7300417348742,
+      "active": 2,
+      "queued": 0,
+      "reserved_tokens": 225,
+      "used_tokens": 133,
+      "kv_tensor_bytes": 3268608
+    },
+    {
+      "elapsed_ms": 1747.5956669077277,
+      "active": 2,
+      "queued": 0,
+      "reserved_tokens": 225,
+      "used_tokens": 137,
+      "kv_tensor_bytes": 3366912
+    },
+    {
+      "elapsed_ms": 1850.4642499610782,
+      "active": 2,
+      "queued": 0,
+      "reserved_tokens": 225,
+      "used_tokens": 139,
+      "kv_tensor_bytes": 3416064
+    },
+    {
+      "elapsed_ms": 1953.2785001210868,
+      "active": 2,
+      "queued": 0,
+      "reserved_tokens": 225,
+      "used_tokens": 143,
+      "kv_tensor_bytes": 3514368
+    },
+    {
+      "elapsed_ms": 2056.4534589648247,
+      "active": 2,
+      "queued": 0,
+      "reserved_tokens": 225,
+      "used_tokens": 145,
+      "kv_tensor_bytes": 3563520
+    },
+    {
+      "elapsed_ms": 2159.03591690585,
+      "active": 2,
+      "queued": 0,
+      "reserved_tokens": 225,
+      "used_tokens": 149,
+      "kv_tensor_bytes": 3661824
+    },
+    {
+      "elapsed_ms": 2262.206583749503,
+      "active": 2,
+      "queued": 0,
+      "reserved_tokens": 225,
+      "used_tokens": 151,
+      "kv_tensor_bytes": 3710976
+    },
+    {
+      "elapsed_ms": 2365.0073749013245,
+      "active": 2,
+      "queued": 0,
+      "reserved_tokens": 225,
+      "used_tokens": 155,
+      "kv_tensor_bytes": 3809280
+    },
+    {
+      "elapsed_ms": 2466.9561251066625,
+      "active": 2,
+      "queued": 0,
+      "reserved_tokens": 225,
+      "used_tokens": 159,
+      "kv_tensor_bytes": 3907584
+    },
+    {
+      "elapsed_ms": 2569.4929589517415,
+      "active": 2,
+      "queued": 0,
+      "reserved_tokens": 225,
+      "used_tokens": 161,
+      "kv_tensor_bytes": 3956736
+    },
+    {
+      "elapsed_ms": 2672.396874986589,
+      "active": 1,
+      "queued": 0,
+      "reserved_tokens": 153,
+      "used_tokens": 94,
+      "kv_tensor_bytes": 2310144
+    },
+    {
+      "elapsed_ms": 2775.102667044848,
+      "active": 1,
+      "queued": 0,
+      "reserved_tokens": 153,
+      "used_tokens": 97,
+      "kv_tensor_bytes": 2383872
+    },
+    {
+      "elapsed_ms": 2877.4426667951047,
+      "active": 1,
+      "queued": 0,
+      "reserved_tokens": 153,
+      "used_tokens": 100,
+      "kv_tensor_bytes": 2457600
+    },
+    {
+      "elapsed_ms": 2979.8879590816796,
+      "active": 1,
+      "queued": 0,
+      "reserved_tokens": 153,
+      "used_tokens": 103,
+      "kv_tensor_bytes": 2531328
+    },
+    {
+      "elapsed_ms": 3082.422959152609,
+      "active": 1,
+      "queued": 0,
+      "reserved_tokens": 153,
+      "used_tokens": 106,
+      "kv_tensor_bytes": 2605056
+    },
+    {
+      "elapsed_ms": 3185.2710000239313,
+      "active": 1,
+      "queued": 0,
+      "reserved_tokens": 153,
+      "used_tokens": 109,
+      "kv_tensor_bytes": 2678784
+    },
+    {
+      "elapsed_ms": 3287.8231247887015,
+      "active": 1,
+      "queued": 0,
+      "reserved_tokens": 153,
+      "used_tokens": 112,
+      "kv_tensor_bytes": 2752512
+    },
+    {
+      "elapsed_ms": 3390.395666938275,
+      "active": 1,
+      "queued": 0,
+      "reserved_tokens": 153,
+      "used_tokens": 115,
+      "kv_tensor_bytes": 2826240
+    },
+    {
+      "elapsed_ms": 3492.3654589802027,
+      "active": 1,
+      "queued": 0,
+      "reserved_tokens": 153,
+      "used_tokens": 118,
+      "kv_tensor_bytes": 2899968
+    },
+    {
+      "elapsed_ms": 3594.7832497768104,
+      "active": 1,
+      "queued": 0,
+      "reserved_tokens": 153,
+      "used_tokens": 121,
+      "kv_tensor_bytes": 2973696
+    },
+    {
+      "elapsed_ms": 3697.3873749375343,
+      "active": 1,
+      "queued": 0,
+      "reserved_tokens": 153,
+      "used_tokens": 124,
+      "kv_tensor_bytes": 3047424
+    },
+    {
+      "elapsed_ms": 3801.436916925013,
+      "active": 1,
+      "queued": 0,
+      "reserved_tokens": 153,
+      "used_tokens": 126,
+      "kv_tensor_bytes": 3096576
+    },
+    {
+      "elapsed_ms": 3904.6609587967396,
+      "active": 1,
+      "queued": 0,
+      "reserved_tokens": 153,
+      "used_tokens": 129,
+      "kv_tensor_bytes": 3170304
+    },
+    {
+      "elapsed_ms": 4007.8960419632494,
+      "active": 1,
+      "queued": 0,
+      "reserved_tokens": 153,
+      "used_tokens": 132,
+      "kv_tensor_bytes": 3244032
+    },
+    {
+      "elapsed_ms": 4111.055749934167,
+      "active": 1,
+      "queued": 0,
+      "reserved_tokens": 153,
+      "used_tokens": 135,
+      "kv_tensor_bytes": 3317760
+    },
+    {
+      "elapsed_ms": 4214.186458848417,
+      "active": 1,
+      "queued": 0,
+      "reserved_tokens": 153,
+      "used_tokens": 138,
+      "kv_tensor_bytes": 3391488
+    },
+    {
+      "elapsed_ms": 4317.290875129402,
+      "active": 1,
+      "queued": 0,
+      "reserved_tokens": 153,
+      "used_tokens": 141,
+      "kv_tensor_bytes": 3465216
+    },
+    {
+      "elapsed_ms": 4420.433833729476,
+      "active": 1,
+      "queued": 0,
+      "reserved_tokens": 153,
+      "used_tokens": 144,
+      "kv_tensor_bytes": 3538944
+    },
+    {
+      "elapsed_ms": 4523.46875006333,
+      "active": 1,
+      "queued": 0,
+      "reserved_tokens": 153,
+      "used_tokens": 147,
+      "kv_tensor_bytes": 3612672
+    },
+    {
+      "elapsed_ms": 4626.619916874915,
+      "active": 1,
+      "queued": 0,
+      "reserved_tokens": 153,
+      "used_tokens": 150,
+      "kv_tensor_bytes": 3686400
+    }
+  ],
+  "executor_before": {
+    "backend": "transformers",
+    "device": "cpu",
+    "dtype": "float32",
+    "tokenization": "model",
+    "context_limit": 32768,
+    "model": "qwen2",
+    "parameter_bytes": 1976131072,
+    "kv_tensor_bytes_after_last_step": 0,
+    "tensor_batching": true,
+    "rowwise_decode": true,
+    "rowwise_decode_linear_calls": 12844,
+    "attention_implementation": "sdpa",
+    "forward_calls": 264,
+    "batched_forward_calls": 79,
+    "max_forward_batch_size": 2
+  },
+  "executor_after": {
+    "backend": "transformers",
+    "device": "cpu",
+    "dtype": "float32",
+    "tokenization": "model",
+    "context_limit": 32768,
+    "model": "qwen2",
+    "parameter_bytes": 1976131072,
+    "kv_tensor_bytes_after_last_step": 0,
+    "tensor_batching": true,
+    "rowwise_decode": true,
+    "rowwise_decode_linear_calls": 18083,
+    "attention_implementation": "sdpa",
+    "forward_calls": 363,
+    "batched_forward_calls": 110,
+    "max_forward_batch_size": 2
+  },
+  "model": "qwen",
+  "variant": "rowwise",
+  "repetition": 3,
+  "final": {
+    "active": 0,
+    "queued": 0,
+    "reserved_tokens": 0,
+    "used_tokens": 0,
+    "kv_tensor_bytes": 0
+  },
+  "readiness_rss_bytes": 481509376,
+  "post_run_rss_bytes": 2607890432,
+  "host_load": [
+    2.08935546875,
+    2.220703125,
+    2.59033203125
+  ]
+}

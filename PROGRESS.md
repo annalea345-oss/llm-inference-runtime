@@ -1194,3 +1194,87 @@ performance work is broader prompt/context/arrival testing and isolated cache-co
 measurement before cache-layout changes or any default promotion. GPU/MPS and
 quantization would be separate backend milestones, with their own references and
 memory/cancellation verification.
+
+## 2026-12-03 — Varied chat workload comparison
+
+- Started from merged rowwise-projection main (`abfc8c3`). Added a reproducible
+  measurement harness for varied chat without changing inference, admission,
+  scheduling, API payloads, clients, model weights, or defaults.
+- Compared unbatched, ordinary-batched, and rowwise-batched modes while holding
+  SDPA attention, CPU float32 and two Torch threads constant. Eager remains the
+  normal startup default and is not part of this new comparison. Both existing
+  pinned SmolLM2-135M-Instruct and Qwen2.5-0.5B-Instruct checkpoints are reused.
+- Eight inputs form four two-request workloads: brief factual/arithmetic,
+  coding/explanation, longer scripted project histories, and a longer explanation
+  with a shorter question submitted after streaming begins. The longer histories
+  have eight scripted user/assistant pairs plus a final question; they are supplied
+  message histories, not generated conversations or persistent cross-turn KV reuse.
+- Staggered runs require nonempty first content and a health check proving the
+  first request is still active before the second submission. They record the
+  event-based offset and observed runtime counters, instead of assuming that a
+  fixed sleep produced overlap. HTTP clients, gate/observer/request tasks, and
+  owned server processes are closed on errors/cancellation.
+- Reused the strict HTTP benchmark parser through a small complete-SSE-frame relay
+  that supplies full messages, captures text, and observes first content. Measures
+  actual completion tokens, pair elapsed time/throughput, per-case first-content
+  and completion latency, 100ms sampled logical/owned-KV counters, and RSS outside
+  timing. Polling/relay overhead is included uniformly; sampled memory is not a
+  physical peak. Direct `.generate()` references use the same SDPA checkpoint,
+  template, greedy settings and caps; text/usage/finish mismatches are retained
+  and flag affected groups rather than being silently excluded.
+- Three repetitions rotate mode order; workload order reverses on alternate
+  repetitions. Fresh server per model/repetition/mode. Reference generation,
+  loading, one single-request preflight and one warmup per server, final cleanup,
+  and RSS reads are excluded from timed pairs. No model tests or profiler runs
+  overlap timing. Host load/thermals remain uncontrolled, and small short-request
+  differences are not statistical guarantees.
+
+- Completed **72 timed pairs / 144 measured HTTP completions**, generating
+  **5,616 output tokens**, across 18 fresh primary servers. All 144 replies match
+  direct SDPA reference text, usage and finish reason; all 36 excluded preflight/
+  warmup replies also match. The chat API does not expose token IDs, so this is
+  not claimed as an HTTP token-ID comparison. All 18 staggered pairs observed two
+  active requests after proving the first was streaming/active before late submit.
+- Rowwise versus unbatched median throughput varies by workload. For SmolLM2,
+  brief/mixed/history/staggered changes are **+31.8% / -0.1% / -29.6% / -3.0%**.
+  For Qwen they are **+30.0% / +4.1% / -6.3% / +1.9%**. Rowwise beats ordinary
+  batching in all eight model/workload medians, but is not consistently faster
+  than unbatched. Short-pair variation is substantial, and one Qwen rowwise brief
+  repetition never uses a specialized projection. All 24 batch and 24 rowwise
+  pairs use real shared forwards, but only 23/24 rowwise pairs use specialized
+  Linear calls. Brief gains cannot all be attributed to rowwise projection math.
+- Histories have 674/690 prompt tokens for SmolLM2 and 665/665 for Qwen. Larger
+  histories cost time both before and after visible content. SmolLM2 History A
+  first-content/completion medians are 1.66/2.53 s unbatched versus 1.83/3.60 s
+  rowwise. The regression is not established to be only prefill: growing-context
+  attention, cache pack/split, prefill math, and other overhead need separation.
+  Qwen mixed throughput improves 26.34→27.42 tokens/s; its staggered gain is
+  smaller, 26.90→27.42. These fixtures do not establish a global best mode.
+- Median pair-maximum observed KV bytes rise from roughly 4.5 MiB on brief input
+  to 62.5 MiB with histories for SmolLM2, and 2.0→31.9 MiB for Qwen. Modes have
+  similar owned storage for equal inputs/outputs. All 72 pairs settle to zero
+  active/queued requests, logical reserved/used tokens, and owned KV bytes.
+  Post-run RSS samples are 0.64–1.30 GiB and 2.01–2.53 GiB respectively, not peaks
+  or physical memory caps. Zero owned KV does not imply RSS returns to startup.
+- **582 Python tests passed**, including 12 new harness cases: valid history
+  inputs, full message forwarding, fragmented Unicode SSE, strict parser failures,
+  empty-role gating, observed/failed staggered arrivals, cancelled-pair cleanup,
+  reference mismatch fields, and per-case summary fidelity. Syntax/whitespace
+  checks passed. All measured source hashes match; runtime source files remain
+  unchanged from merged main. All 10/11 checkpoint-file hashes match the prior
+  milestone. No model/dependency download or Android build was needed.
+- Added [CHAT_WORKLOADS.md](CHAT_WORKLOADS.md), the runner and harness tests,
+  updated README/rowwise guidance, and recorded raw outputs/latencies, arrival
+  proofs, memory observations, hashes, manifests, server logs and verification in
+  [benchmarks/chat-workloads](benchmarks/chat-workloads/README.md). All 18 primary
+  servers and the separate smoke check's three servers shut down gracefully.
+  Earlier benchmark data, models, client/IDE files, and untracked `error.log`
+  are preserved. No temporary server is left running.
+
+Keep the existing defaults. The next focused investigation should separately
+measure history prefill, growing-context decode and cache pack/split before
+choosing a cache-layout change or phase-dependent batching policy. Individual
+prefill plus shared decode is a candidate, not an implemented or proven faster
+policy. This study tests integration/performance on small scripted fixtures;
+factual accuracy, generated-code quality, many-client traffic and other backends
+remain separate questions.

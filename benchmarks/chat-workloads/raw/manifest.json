@@ -1,0 +1,771 @@
+{
+  "status": "complete",
+  "started_at": "2026-12-03T13:00:58.283747+00:00",
+  "platform": "macOS-15.7.2-arm64-arm-64bit",
+  "python": "3.12.7",
+  "torch": "2.14.1",
+  "transformers": "4.57.6",
+  "source_sha256": {
+    "src/llm_runtime/__init__.py": "e4f00ee8c608e5782fcc3b9be788adbd0cb709bd827bff205f297c23e9415620",
+    "src/llm_runtime/api.py": "41d5c05479264ce1a93e20cd641b04a694e332147e691a41336b6bf1d0bb15c7",
+    "src/llm_runtime/batching.py": "bb566ce411c3af210c05d82a40e0b89c277b28dcc32bcac686c429b43d396738",
+    "src/llm_runtime/benchmark.py": "7278b82259ac3cb8dfc5af8544f392a3cbe52d8e53ec6d66e0cd2bb95732a8c2",
+    "src/llm_runtime/chat.py": "98403287c68de4780792f335c3956fcf0fd5bcbcae0e7280b76930310b65d777",
+    "src/llm_runtime/comparison.py": "adc01df78b2d3ca4673b1515e1591f169424bd0d5ae36577eca05af7413798ef",
+    "src/llm_runtime/config.py": "7aac6715b5e51781b0679432bc7aadbb05e7c4803e5b1259eb6f4d61274e5e1d",
+    "src/llm_runtime/cpu_linear.py": "ecb3cabab69e591e83bef64b1979c553b1c108c6e81af2320ae14761a24db661",
+    "src/llm_runtime/download_model.py": "e1b6b63e60252d7c7cb0c99271515b7e8983cee427c0cfc73c50f840b5e3a5e1",
+    "src/llm_runtime/executor.py": "fcf61dc73b6a4b132c6b8e9883ffa999c29a54d8f91d35c48e05d05f70ee823e",
+    "src/llm_runtime/http_benchmark.py": "5aaf3f32c3b5630254277b42cc999507cc4c90a09c98d19b3b259d86c598aa5c",
+    "src/llm_runtime/kv_cache.py": "1e468e46040d37289e9763ae6e81ae17fb1f8d3fe85fdf578e2dd75aa0f73cb1",
+    "src/llm_runtime/local.py": "8c96a30bbd10c1a9df612d01e819815846bd5c6f5122f107d2ab53e38ed752ee",
+    "src/llm_runtime/local_executor.py": "6ac94e3469712bf12fa52644b72e8c2d0bf07eb6ee18347921ad4564bd69557a",
+    "src/llm_runtime/metrics.py": "ad0ed90d90465dd2562903ad11cff28c29aae928bf9276f73c246ccadf5a868a",
+    "src/llm_runtime/protocol.py": "8eeebed1118ac3c8a3c23e5a3d1a806fe5450ea3c08718a951cf68ebca14282d",
+    "src/llm_runtime/scheduler.py": "0c412a734e35b0b79904b49dfcea22ca087a61c88818881da8f6b739e2a434a9",
+    "src/llm_runtime/worker.py": "2105ecc594a93fae6ddff4078447e3f5fc43bde94a6ece0abddd264cfb9ca1e7",
+    "scripts/verify_chat_workloads.py": "e8de86d48aac4612acef661296860bd8c8d7f878d767bfbfdf58d1f98ab61b92",
+    "scripts/verify_tensor_batching.py": "0bd2488e162bd7eecdfc7fe7ce02db151da4c0619870e87615a6826f670b04af"
+  },
+  "workloads": [
+    {
+      "id": "brief",
+      "arrival": "together",
+      "cases": [
+        {
+          "id": "capital",
+          "messages": [
+            {
+              "role": "user",
+              "content": "What is the capital of France? Reply with only the city name."
+            }
+          ],
+          "max_tokens": 16
+        },
+        {
+          "id": "arithmetic",
+          "messages": [
+            {
+              "role": "user",
+              "content": "What is 7 plus 5? Reply with only the number."
+            }
+          ],
+          "max_tokens": 16
+        }
+      ]
+    },
+    {
+      "id": "mixed",
+      "arrival": "together",
+      "cases": [
+        {
+          "id": "code",
+          "messages": [
+            {
+              "role": "user",
+              "content": "Write a short Python function that returns the largest number in a list. Include an empty-list check."
+            }
+          ],
+          "max_tokens": 64
+        },
+        {
+          "id": "explanation",
+          "messages": [
+            {
+              "role": "user",
+              "content": "Explain the difference between RAM and disk storage to a beginner. Give one everyday analogy."
+            }
+          ],
+          "max_tokens": 64
+        }
+      ]
+    },
+    {
+      "id": "history",
+      "arrival": "together",
+      "cases": [
+        {
+          "id": "history_a",
+          "messages": [
+            {
+              "role": "system",
+              "content": "Use the conversation notes. Answer clearly and briefly."
+            },
+            {
+              "role": "user",
+              "content": "Day 1 notes for Harbor: we reviewed the schedule, checked the equipment, and discussed the next delivery. The priority item is a replacement water pump. Please remember these notes."
+            },
+            {
+              "role": "assistant",
+              "content": "Noted for day 1: Harbor has reviewed its schedule and equipment. The priority item remains a replacement water pump; the team will check the next delivery."
+            },
+            {
+              "role": "user",
+              "content": "Day 2 notes for Harbor: we reviewed the schedule, checked the equipment, and discussed the next delivery. The priority item is a replacement water pump. Please remember these notes."
+            },
+            {
+              "role": "assistant",
+              "content": "Noted for day 2: Harbor has reviewed its schedule and equipment. The priority item remains a replacement water pump; the team will check the next delivery."
+            },
+            {
+              "role": "user",
+              "content": "Day 3 notes for Harbor: we reviewed the schedule, checked the equipment, and discussed the next delivery. The priority item is a replacement water pump. Please remember these notes."
+            },
+            {
+              "role": "assistant",
+              "content": "Noted for day 3: Harbor has reviewed its schedule and equipment. The priority item remains a replacement water pump; the team will check the next delivery."
+            },
+            {
+              "role": "user",
+              "content": "Day 4 notes for Harbor: we reviewed the schedule, checked the equipment, and discussed the next delivery. The priority item is a replacement water pump. Please remember these notes."
+            },
+            {
+              "role": "assistant",
+              "content": "Noted for day 4: Harbor has reviewed its schedule and equipment. The priority item remains a replacement water pump; the team will check the next delivery."
+            },
+            {
+              "role": "user",
+              "content": "Day 5 notes for Harbor: we reviewed the schedule, checked the equipment, and discussed the next delivery. The priority item is a replacement water pump. Please remember these notes."
+            },
+            {
+              "role": "assistant",
+              "content": "Noted for day 5: Harbor has reviewed its schedule and equipment. The priority item remains a replacement water pump; the team will check the next delivery."
+            },
+            {
+              "role": "user",
+              "content": "Day 6 notes for Harbor: we reviewed the schedule, checked the equipment, and discussed the next delivery. The priority item is a replacement water pump. Please remember these notes."
+            },
+            {
+              "role": "assistant",
+              "content": "Noted for day 6: Harbor has reviewed its schedule and equipment. The priority item remains a replacement water pump; the team will check the next delivery."
+            },
+            {
+              "role": "user",
+              "content": "Day 7 notes for Harbor: we reviewed the schedule, checked the equipment, and discussed the next delivery. The priority item is a replacement water pump. Please remember these notes."
+            },
+            {
+              "role": "assistant",
+              "content": "Noted for day 7: Harbor has reviewed its schedule and equipment. The priority item remains a replacement water pump; the team will check the next delivery."
+            },
+            {
+              "role": "user",
+              "content": "Day 8 notes for Harbor: we reviewed the schedule, checked the equipment, and discussed the next delivery. The priority item is a replacement water pump. Please remember these notes."
+            },
+            {
+              "role": "assistant",
+              "content": "Noted for day 8: Harbor has reviewed its schedule and equipment. The priority item remains a replacement water pump; the team will check the next delivery."
+            },
+            {
+              "role": "user",
+              "content": "What is our priority item, and what should we check next? Give two brief sentences."
+            }
+          ],
+          "max_tokens": 48
+        },
+        {
+          "id": "history_b",
+          "messages": [
+            {
+              "role": "system",
+              "content": "Use the conversation notes. Answer clearly and briefly."
+            },
+            {
+              "role": "user",
+              "content": "Day 1 notes for Orchard: we reviewed the schedule, checked the equipment, and discussed the next delivery. The priority item is a new temperature sensor. Please remember these notes."
+            },
+            {
+              "role": "assistant",
+              "content": "Noted for day 1: Orchard has reviewed its schedule and equipment. The priority item remains a new temperature sensor; the team will check the next delivery."
+            },
+            {
+              "role": "user",
+              "content": "Day 2 notes for Orchard: we reviewed the schedule, checked the equipment, and discussed the next delivery. The priority item is a new temperature sensor. Please remember these notes."
+            },
+            {
+              "role": "assistant",
+              "content": "Noted for day 2: Orchard has reviewed its schedule and equipment. The priority item remains a new temperature sensor; the team will check the next delivery."
+            },
+            {
+              "role": "user",
+              "content": "Day 3 notes for Orchard: we reviewed the schedule, checked the equipment, and discussed the next delivery. The priority item is a new temperature sensor. Please remember these notes."
+            },
+            {
+              "role": "assistant",
+              "content": "Noted for day 3: Orchard has reviewed its schedule and equipment. The priority item remains a new temperature sensor; the team will check the next delivery."
+            },
+            {
+              "role": "user",
+              "content": "Day 4 notes for Orchard: we reviewed the schedule, checked the equipment, and discussed the next delivery. The priority item is a new temperature sensor. Please remember these notes."
+            },
+            {
+              "role": "assistant",
+              "content": "Noted for day 4: Orchard has reviewed its schedule and equipment. The priority item remains a new temperature sensor; the team will check the next delivery."
+            },
+            {
+              "role": "user",
+              "content": "Day 5 notes for Orchard: we reviewed the schedule, checked the equipment, and discussed the next delivery. The priority item is a new temperature sensor. Please remember these notes."
+            },
+            {
+              "role": "assistant",
+              "content": "Noted for day 5: Orchard has reviewed its schedule and equipment. The priority item remains a new temperature sensor; the team will check the next delivery."
+            },
+            {
+              "role": "user",
+              "content": "Day 6 notes for Orchard: we reviewed the schedule, checked the equipment, and discussed the next delivery. The priority item is a new temperature sensor. Please remember these notes."
+            },
+            {
+              "role": "assistant",
+              "content": "Noted for day 6: Orchard has reviewed its schedule and equipment. The priority item remains a new temperature sensor; the team will check the next delivery."
+            },
+            {
+              "role": "user",
+              "content": "Day 7 notes for Orchard: we reviewed the schedule, checked the equipment, and discussed the next delivery. The priority item is a new temperature sensor. Please remember these notes."
+            },
+            {
+              "role": "assistant",
+              "content": "Noted for day 7: Orchard has reviewed its schedule and equipment. The priority item remains a new temperature sensor; the team will check the next delivery."
+            },
+            {
+              "role": "user",
+              "content": "Day 8 notes for Orchard: we reviewed the schedule, checked the equipment, and discussed the next delivery. The priority item is a new temperature sensor. Please remember these notes."
+            },
+            {
+              "role": "assistant",
+              "content": "Noted for day 8: Orchard has reviewed its schedule and equipment. The priority item remains a new temperature sensor; the team will check the next delivery."
+            },
+            {
+              "role": "user",
+              "content": "What is our priority item, and what should we check next? Give two brief sentences."
+            }
+          ],
+          "max_tokens": 48
+        }
+      ]
+    },
+    {
+      "id": "staggered",
+      "arrival": "after_first_content",
+      "cases": [
+        {
+          "id": "long_first",
+          "messages": [
+            {
+              "role": "user",
+              "content": "Explain how a browser loads a webpage, from entering its address to seeing the page. Describe eight steps with a short explanation for each."
+            }
+          ],
+          "max_tokens": 96
+        },
+        {
+          "id": "short_late",
+          "messages": [
+            {
+              "role": "user",
+              "content": "Explain DNS in two short sentences for a beginner."
+            }
+          ],
+          "max_tokens": 32
+        }
+      ]
+    }
+  ],
+  "protocol": {
+    "attention": "sdpa",
+    "threads": 2,
+    "dtype": "float32",
+    "device": "cpu",
+    "repetitions": 3,
+    "requests_per_pair": 2,
+    "setting_order": "rotate three variants between repetitions; reverse workload order on alternate repetitions",
+    "excluded": "model loading, independent references, one single-request preflight and one warmup per server, cleanup and RSS reads",
+    "included": "100ms health sampling, chat SSE relay/parsing; stagger includes the first-content gate and health check",
+    "memory": "health KV counters sampled during pairs; RSS readiness/post-run only; neither is a physical peak"
+  },
+  "finished_at": "2026-12-03T13:07:10.871337+00:00",
+  "summary": [
+    {
+      "model": "qwen",
+      "workload": "brief",
+      "variant": "single",
+      "runs": 3,
+      "all_references_match": true,
+      "median_tokens_per_second": 10.397641319980172,
+      "median_pair_seconds": 0.48087829211726785,
+      "median_observed_kv_bytes": 2138112,
+      "case_latency_medians_ms": {
+        "arithmetic": {
+          "first_content": 444.71275014802814,
+          "completion": 480.3935410454869
+        },
+        "capital": {
+          "first_content": 430.5187501013279,
+          "completion": 464.79129092767835
+        }
+      }
+    },
+    {
+      "model": "qwen",
+      "workload": "brief",
+      "variant": "batch",
+      "runs": 3,
+      "all_references_match": true,
+      "median_tokens_per_second": 11.562928236442625,
+      "median_pair_seconds": 0.432416417170316,
+      "median_observed_kv_bytes": 2113536,
+      "case_latency_medians_ms": {
+        "arithmetic": {
+          "first_content": 397.40370819345117,
+          "completion": 431.808041408658
+        },
+        "capital": {
+          "first_content": 364.9889579974115,
+          "completion": 398.7182080745697
+        }
+      }
+    },
+    {
+      "model": "qwen",
+      "workload": "brief",
+      "variant": "rowwise",
+      "runs": 3,
+      "all_references_match": true,
+      "median_tokens_per_second": 13.518490059819802,
+      "median_pair_seconds": 0.36986379232257605,
+      "median_observed_kv_bytes": 2113536,
+      "case_latency_medians_ms": {
+        "arithmetic": {
+          "first_content": 333.8009580038488,
+          "completion": 369.20445784926414
+        },
+        "capital": {
+          "first_content": 334.0172911994159,
+          "completion": 369.16804127395153
+        }
+      }
+    },
+    {
+      "model": "qwen",
+      "workload": "history",
+      "variant": "single",
+      "runs": 3,
+      "all_references_match": true,
+      "median_tokens_per_second": 6.4928415748511945,
+      "median_pair_seconds": 5.23653620807454,
+      "median_observed_kv_bytes": 33398784,
+      "case_latency_medians_ms": {
+        "history_a": {
+          "first_content": 4061.8297499604523,
+          "completion": 5200.041541829705
+        },
+        "history_b": {
+          "first_content": 4258.986375294626,
+          "completion": 5235.84287520498
+        }
+      }
+    },
+    {
+      "model": "qwen",
+      "workload": "history",
+      "variant": "batch",
+      "runs": 3,
+      "all_references_match": true,
+      "median_tokens_per_second": 5.772782148155722,
+      "median_pair_seconds": 5.889707792084664,
+      "median_observed_kv_bytes": 33374208,
+      "case_latency_medians_ms": {
+        "history_a": {
+          "first_content": 4132.2644171305,
+          "completion": 5853.133209049702
+        },
+        "history_b": {
+          "first_content": 4381.815334316343,
+          "completion": 5889.06087493524
+        }
+      }
+    },
+    {
+      "model": "qwen",
+      "workload": "history",
+      "variant": "rowwise",
+      "runs": 3,
+      "all_references_match": true,
+      "median_tokens_per_second": 6.085248151642181,
+      "median_pair_seconds": 5.5872824168764055,
+      "median_observed_kv_bytes": 33423360,
+      "case_latency_medians_ms": {
+        "history_a": {
+          "first_content": 4138.701417017728,
+          "completion": 5549.458417110145
+        },
+        "history_b": {
+          "first_content": 4364.339208230376,
+          "completion": 5586.640166118741
+        }
+      }
+    },
+    {
+      "model": "qwen",
+      "workload": "mixed",
+      "variant": "single",
+      "runs": 3,
+      "all_references_match": true,
+      "median_tokens_per_second": 26.344351078520344,
+      "median_pair_seconds": 4.858726624865085,
+      "median_observed_kv_bytes": 5382144,
+      "case_latency_medians_ms": {
+        "code": {
+          "first_content": 428.83479222655296,
+          "completion": 4824.043416883796
+        },
+        "explanation": {
+          "first_content": 566.5533333085477,
+          "completion": 4858.12570899725
+        }
+      }
+    },
+    {
+      "model": "qwen",
+      "workload": "mixed",
+      "variant": "batch",
+      "runs": 3,
+      "all_references_match": true,
+      "median_tokens_per_second": 20.908302250593287,
+      "median_pair_seconds": 6.121970041655004,
+      "median_observed_kv_bytes": 5357568,
+      "case_latency_medians_ms": {
+        "code": {
+          "first_content": 362.13375022634864,
+          "completion": 6087.143541779369
+        },
+        "explanation": {
+          "first_content": 515.2675407007337,
+          "completion": 6121.341374702752
+        }
+      }
+    },
+    {
+      "model": "qwen",
+      "workload": "mixed",
+      "variant": "rowwise",
+      "runs": 3,
+      "all_references_match": true,
+      "median_tokens_per_second": 27.424727071022296,
+      "median_pair_seconds": 4.667320833075792,
+      "median_observed_kv_bytes": 5357568,
+      "case_latency_medians_ms": {
+        "code": {
+          "first_content": 330.4498749785125,
+          "completion": 4632.017166353762
+        },
+        "explanation": {
+          "first_content": 461.11050015315413,
+          "completion": 4666.685041971505
+        }
+      }
+    },
+    {
+      "model": "qwen",
+      "workload": "staggered",
+      "variant": "single",
+      "runs": 3,
+      "all_references_match": true,
+      "median_tokens_per_second": 26.904983160576453,
+      "median_pair_seconds": 4.757482999935746,
+      "median_observed_kv_bytes": 3956736,
+      "case_latency_medians_ms": {
+        "long_first": {
+          "first_content": 231.04987479746342,
+          "completion": 4756.919582840055
+        },
+        "short_late": {
+          "first_content": 359.4373329542577,
+          "completion": 2464.477500412613
+        }
+      }
+    },
+    {
+      "model": "qwen",
+      "workload": "staggered",
+      "variant": "batch",
+      "runs": 3,
+      "all_references_match": true,
+      "median_tokens_per_second": 22.613713465713467,
+      "median_pair_seconds": 5.660282208584249,
+      "median_observed_kv_bytes": 3956736,
+      "case_latency_medians_ms": {
+        "long_first": {
+          "first_content": 229.4233748689294,
+          "completion": 5659.799333196133
+        },
+        "short_late": {
+          "first_content": 422.98020888119936,
+          "completion": 3448.624084237963
+        }
+      }
+    },
+    {
+      "model": "qwen",
+      "workload": "staggered",
+      "variant": "rowwise",
+      "runs": 3,
+      "all_references_match": true,
+      "median_tokens_per_second": 27.423951467782796,
+      "median_pair_seconds": 4.667452834080905,
+      "median_observed_kv_bytes": 3956736,
+      "case_latency_medians_ms": {
+        "long_first": {
+          "first_content": 226.92233324050903,
+          "completion": 4666.97504138574
+        },
+        "short_late": {
+          "first_content": 357.9035419970751,
+          "completion": 2398.1001670472324
+        }
+      }
+    },
+    {
+      "model": "smollm2",
+      "workload": "brief",
+      "variant": "single",
+      "runs": 3,
+      "all_references_match": true,
+      "median_tokens_per_second": 51.77438734758975,
+      "median_pair_seconds": 0.34766225004568696,
+      "median_observed_kv_bytes": 4700160,
+      "case_latency_medians_ms": {
+        "arithmetic": {
+          "first_content": 188.07637505233288,
+          "completion": 347.0230419188738
+        },
+        "capital": {
+          "first_content": 163.80662517622113,
+          "completion": 322.67016684636474
+        }
+      }
+    },
+    {
+      "model": "smollm2",
+      "workload": "brief",
+      "variant": "batch",
+      "runs": 3,
+      "all_references_match": true,
+      "median_tokens_per_second": 46.579551470123896,
+      "median_pair_seconds": 0.38643566612154245,
+      "median_observed_kv_bytes": 4608000,
+      "case_latency_medians_ms": {
+        "arithmetic": {
+          "first_content": 133.21833405643702,
+          "completion": 385.7929166406393
+        },
+        "capital": {
+          "first_content": 133.2467091269791,
+          "completion": 373.2052091509104
+        }
+      }
+    },
+    {
+      "model": "smollm2",
+      "workload": "brief",
+      "variant": "rowwise",
+      "runs": 3,
+      "all_references_match": true,
+      "median_tokens_per_second": 68.23844651810795,
+      "median_pair_seconds": 0.2637809170410037,
+      "median_observed_kv_bytes": 4654080,
+      "case_latency_medians_ms": {
+        "arithmetic": {
+          "first_content": 109.83675019815564,
+          "completion": 263.1280841305852
+        },
+        "capital": {
+          "first_content": 109.88641623407602,
+          "completion": 249.7481661848724
+        }
+      }
+    },
+    {
+      "model": "smollm2",
+      "workload": "history",
+      "variant": "single",
+      "runs": 3,
+      "all_references_match": true,
+      "median_tokens_per_second": 24.463974270834445,
+      "median_pair_seconds": 2.534338832832873,
+      "median_observed_kv_bytes": 65479680,
+      "case_latency_medians_ms": {
+        "history_a": {
+          "first_content": 1660.7029591687024,
+          "completion": 2531.802459154278
+        },
+        "history_b": {
+          "first_content": 1690.8809170126915,
+          "completion": 2533.7487501092255
+        }
+      }
+    },
+    {
+      "model": "smollm2",
+      "workload": "history",
+      "variant": "batch",
+      "runs": 3,
+      "all_references_match": true,
+      "median_tokens_per_second": 14.331072625981593,
+      "median_pair_seconds": 4.326263749971986,
+      "median_observed_kv_bytes": 65479680,
+      "case_latency_medians_ms": {
+        "history_a": {
+          "first_content": 2058.8530828244984,
+          "completion": 4324.609415605664
+        },
+        "history_b": {
+          "first_content": 2160.6524167582393,
+          "completion": 4325.584250036627
+        }
+      }
+    },
+    {
+      "model": "smollm2",
+      "workload": "history",
+      "variant": "rowwise",
+      "runs": 3,
+      "all_references_match": true,
+      "median_tokens_per_second": 17.216587778278054,
+      "median_pair_seconds": 3.6011781659908593,
+      "median_observed_kv_bytes": 65479680,
+      "case_latency_medians_ms": {
+        "history_a": {
+          "first_content": 1833.60704081133,
+          "completion": 3599.753915797919
+        },
+        "history_b": {
+          "first_content": 1906.988250091672,
+          "completion": 3600.548790767789
+        }
+      }
+    },
+    {
+      "model": "smollm2",
+      "workload": "mixed",
+      "variant": "single",
+      "runs": 3,
+      "all_references_match": true,
+      "median_tokens_per_second": 73.04898398626571,
+      "median_pair_seconds": 1.7522488748654723,
+      "median_observed_kv_bytes": 10045440,
+      "case_latency_medians_ms": {
+        "code": {
+          "first_content": 151.19495941326022,
+          "completion": 1739.046041853726
+        },
+        "explanation": {
+          "first_content": 225.0020420178771,
+          "completion": 1751.5805000439286
+        }
+      }
+    },
+    {
+      "model": "smollm2",
+      "workload": "mixed",
+      "variant": "batch",
+      "runs": 3,
+      "all_references_match": true,
+      "median_tokens_per_second": 36.2255884899304,
+      "median_pair_seconds": 3.5334139578044415,
+      "median_observed_kv_bytes": 10137600,
+      "case_latency_medians_ms": {
+        "code": {
+          "first_content": 214.2660841345787,
+          "completion": 3518.1299578398466
+        },
+        "explanation": {
+          "first_content": 342.1138753183186,
+          "completion": 3532.488875091076
+        }
+      }
+    },
+    {
+      "model": "smollm2",
+      "workload": "mixed",
+      "variant": "rowwise",
+      "runs": 3,
+      "all_references_match": true,
+      "median_tokens_per_second": 72.94548575447527,
+      "median_pair_seconds": 1.7547350418753922,
+      "median_observed_kv_bytes": 9953280,
+      "case_latency_medians_ms": {
+        "code": {
+          "first_content": 174.81158394366503,
+          "completion": 1740.3250839561224
+        },
+        "explanation": {
+          "first_content": 247.80912464484572,
+          "completion": 1754.0251668542624
+        }
+      }
+    },
+    {
+      "model": "smollm2",
+      "workload": "staggered",
+      "variant": "single",
+      "runs": 3,
+      "all_references_match": true,
+      "median_tokens_per_second": 71.0128798962,
+      "median_pair_seconds": 1.7039162497967482,
+      "median_observed_kv_bytes": 6727680,
+      "case_latency_medians_ms": {
+        "long_first": {
+          "first_content": 99.72433280199766,
+          "completion": 1703.3902080729604
+        },
+        "short_late": {
+          "first_content": 150.9187500923872,
+          "completion": 758.2913329824805
+        }
+      }
+    },
+    {
+      "model": "smollm2",
+      "workload": "staggered",
+      "variant": "batch",
+      "runs": 3,
+      "all_references_match": true,
+      "median_tokens_per_second": 52.42092521602481,
+      "median_pair_seconds": 2.308238542173058,
+      "median_observed_kv_bytes": 6819840,
+      "case_latency_medians_ms": {
+        "long_first": {
+          "first_content": 126.66504085063934,
+          "completion": 2307.7354580163956
+        },
+        "short_late": {
+          "first_content": 202.42949994280934,
+          "completion": 1327.8244161047041
+        }
+      }
+    },
+    {
+      "model": "smollm2",
+      "workload": "staggered",
+      "variant": "rowwise",
+      "runs": 3,
+      "all_references_match": true,
+      "median_tokens_per_second": 68.88902241721254,
+      "median_pair_seconds": 1.7564482083544135,
+      "median_observed_kv_bytes": 6912000,
+      "case_latency_medians_ms": {
+        "long_first": {
+          "first_content": 138.0452923476696,
+          "completion": 1755.9175002388656
+        },
+        "short_late": {
+          "first_content": 186.71616725623608,
+          "completion": 751.351083163172
+        }
+      }
+    }
+  ],
+  "measured_runs": 72,
+  "measured_requests": 144,
+  "measured_output_tokens": 5616,
+  "reference_mismatches": []
+}

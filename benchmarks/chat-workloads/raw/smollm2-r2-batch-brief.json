@@ -1,0 +1,240 @@
+{
+  "elapsed_seconds": 0.7168046250008047,
+  "completed": 2,
+  "rejected": 0,
+  "errors": 0,
+  "timeouts": 0,
+  "completed_requests_per_second": 2.7901605685060344,
+  "usage_verified_requests": 2,
+  "usage_missing_requests": 0,
+  "completed_tokens_per_second": 25.11144511655431,
+  "latency_ms": {
+    "headers": {
+      "count": 2,
+      "mean": 1.8009170889854431,
+      "p50": 1.6248337924480438,
+      "p95": 1.9770003855228424,
+      "p99": 1.9770003855228424
+    },
+    "first_content": {
+      "count": 2,
+      "mean": 232.5005210004747,
+      "p50": 204.23254184424877,
+      "p95": 260.7685001567006,
+      "p99": 260.7685001567006
+    },
+    "completion": {
+      "count": 2,
+      "mean": 703.4288544673473,
+      "p50": 690.7705417834222,
+      "p95": 716.0871671512723,
+      "p99": 716.0871671512723
+    }
+  },
+  "content_delta_gap_ms": {
+    "count": 14,
+    "mean": 66.30630059433835,
+    "p50": 48.65350015461445,
+    "p95": 211.41887502744794,
+    "p99": 211.41887502744794
+  },
+  "samples": [
+    {
+      "index": 0,
+      "status": "completed",
+      "http_status": 200,
+      "message": null,
+      "usage": {
+        "prompt_tokens": 45,
+        "completion_tokens": 8,
+        "total_tokens": 53
+      },
+      "usage_status": "verified",
+      "content_deltas": 7,
+      "finish_reason": "stop",
+      "timings_ms": {
+        "headers": 1.6248337924480438,
+        "first_content": 204.23254184424877,
+        "completion": 690.7705417834222,
+        "content_delta_gaps": [
+          56.67599989101291,
+          50.089458003640175,
+          48.65058418363333,
+          61.99224991723895,
+          211.41887502744794,
+          44.318166095763445
+        ]
+      },
+      "stream_metadata": {
+        "created_policy": "stable",
+        "first_created": 1796302919,
+        "last_created": 1796302919,
+        "created_changes": 0
+      },
+      "request_id": "f7cddbf1d8cc4ca49f67ddbe401296ee",
+      "elapsed_ms": 691.0509997978806,
+      "case": "capital",
+      "text": "The capital of France is Paris.",
+      "reference_match": {
+        "text": true,
+        "usage": true,
+        "finish_reason": true
+      }
+    },
+    {
+      "index": 1,
+      "status": "completed",
+      "http_status": 200,
+      "message": null,
+      "usage": {
+        "prompt_tokens": 45,
+        "completion_tokens": 10,
+        "total_tokens": 55
+      },
+      "usage_status": "verified",
+      "content_deltas": 9,
+      "finish_reason": "stop",
+      "timings_ms": {
+        "headers": 1.9770003855228424,
+        "first_content": 260.7685001567006,
+        "completion": 716.0871671512723,
+        "content_delta_gaps": [
+          50.07891682907939,
+          48.65350015461445,
+          62.01541610062122,
+          211.38737490400672,
+          44.33108400553465,
+          13.27112503349781,
+          13.018874917179346,
+          12.386583257466555
+        ]
+      },
+      "stream_metadata": {
+        "created_policy": "stable",
+        "first_created": 1796302919,
+        "last_created": 1796302919,
+        "created_changes": 0
+      },
+      "request_id": "cdd5d0dd1d1040ca91a0c16c7770fb66",
+      "elapsed_ms": 716.3548753596842,
+      "case": "arithmetic",
+      "text": "7 + 5 = 12.",
+      "reference_match": {
+        "text": true,
+        "usage": true,
+        "finish_reason": true
+      }
+    }
+  ],
+  "workload": "brief",
+  "arrival": null,
+  "observations": [
+    {
+      "elapsed_ms": 1.4693750999867916,
+      "active": 0,
+      "queued": 0,
+      "reserved_tokens": 0,
+      "used_tokens": 0,
+      "kv_tensor_bytes": 0
+    },
+    {
+      "elapsed_ms": 103.93162490800023,
+      "active": 2,
+      "queued": 0,
+      "reserved_tokens": 122,
+      "used_tokens": 32,
+      "kv_tensor_bytes": 1474560
+    },
+    {
+      "elapsed_ms": 205.59324976056814,
+      "active": 2,
+      "queued": 0,
+      "reserved_tokens": 122,
+      "used_tokens": 91,
+      "kv_tensor_bytes": 4193280
+    },
+    {
+      "elapsed_ms": 308.0495838075876,
+      "active": 2,
+      "queued": 0,
+      "reserved_tokens": 122,
+      "used_tokens": 93,
+      "kv_tensor_bytes": 4285440
+    },
+    {
+      "elapsed_ms": 410.8027499169111,
+      "active": 2,
+      "queued": 0,
+      "reserved_tokens": 122,
+      "used_tokens": 97,
+      "kv_tensor_bytes": 4469760
+    },
+    {
+      "elapsed_ms": 530.7731670327485,
+      "active": 2,
+      "queued": 0,
+      "reserved_tokens": 122,
+      "used_tokens": 99,
+      "kv_tensor_bytes": 4561920
+    },
+    {
+      "elapsed_ms": 633.1678749993443,
+      "active": 2,
+      "queued": 0,
+      "reserved_tokens": 122,
+      "used_tokens": 99,
+      "kv_tensor_bytes": 4561920
+    }
+  ],
+  "executor_before": {
+    "backend": "transformers",
+    "device": "cpu",
+    "dtype": "float32",
+    "tokenization": "model",
+    "context_limit": 8192,
+    "model": "llama",
+    "parameter_bytes": 538060032,
+    "kv_tensor_bytes_after_last_step": 0,
+    "tensor_batching": true,
+    "rowwise_decode": false,
+    "rowwise_decode_linear_calls": 0,
+    "attention_implementation": "sdpa",
+    "forward_calls": 372,
+    "batched_forward_calls": 116,
+    "max_forward_batch_size": 2
+  },
+  "executor_after": {
+    "backend": "transformers",
+    "device": "cpu",
+    "dtype": "float32",
+    "tokenization": "model",
+    "context_limit": 8192,
+    "model": "llama",
+    "parameter_bytes": 538060032,
+    "kv_tensor_bytes_after_last_step": 0,
+    "tensor_batching": true,
+    "rowwise_decode": false,
+    "rowwise_decode_linear_calls": 0,
+    "attention_implementation": "sdpa",
+    "forward_calls": 385,
+    "batched_forward_calls": 123,
+    "max_forward_batch_size": 2
+  },
+  "model": "smollm2",
+  "variant": "batch",
+  "repetition": 2,
+  "final": {
+    "active": 0,
+    "queued": 0,
+    "reserved_tokens": 0,
+    "used_tokens": 0,
+    "kv_tensor_bytes": 0
+  },
+  "readiness_rss_bytes": 738312192,
+  "post_run_rss_bytes": 1062453248,
+  "host_load": [
+    2.53369140625,
+    2.29736328125,
+    2.74365234375
+  ]
+}
