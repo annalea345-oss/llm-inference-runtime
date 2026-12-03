@@ -1,0 +1,37 @@
+{
+  "date": "2026-12-03",
+  "python_tests_passed": 582,
+  "additional_test_cases": 12,
+  "measured_pairs": 72,
+  "measured_http_completions": 144,
+  "measured_output_tokens": 5616,
+  "measured_text_usage_finish_matches": 144,
+  "excluded_preflight_warmup_matches": 36,
+  "reference_mismatches": 0,
+  "observed_staggered_pairs": 18,
+  "staggered_pairs_observing_two_active": 18,
+  "ordinary_batch_pairs_using_shared_forwards": 24,
+  "rowwise_pairs_using_shared_forwards": 24,
+  "rowwise_pairs_using_specialized_linear": 23,
+  "rowwise_pairs_without_specialization": [
+    "qwen-r2-rowwise-brief"
+  ],
+  "all_settled_ownership_states_zero": true,
+  "runtime_sources_unchanged_from_merged_main": true,
+  "source_fingerprints_match": true,
+  "model_file_hashes_unchanged": {
+    "smollm2": 10,
+    "qwen": 11
+  },
+  "graceful_primary_server_shutdowns": 18,
+  "graceful_excluded_smoke_server_shutdowns": 3,
+  "defaults": {
+    "attention": "eager",
+    "tensor_batching": false,
+    "rowwise_decode": false,
+    "torch_threads": 2
+  },
+  "measured_attention": "sdpa",
+  "test_source_sha256": "f819d92158213d98c283f2dfcca21095c76027a5e224bd2b92de0f0b1e77f517",
+  "limits": "Small scripted two-client fixtures, three repetitions, uncontrolled host load/thermals. Health/RSS are samples, not physical peaks. No quality score or native HTTP token-ID comparison."
+}

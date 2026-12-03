@@ -1,0 +1,210 @@
+{
+  "elapsed_seconds": 0.432416417170316,
+  "completed": 2,
+  "rejected": 0,
+  "errors": 0,
+  "timeouts": 0,
+  "completed_requests_per_second": 4.62517129457705,
+  "usage_verified_requests": 2,
+  "usage_missing_requests": 0,
+  "completed_tokens_per_second": 11.562928236442625,
+  "latency_ms": {
+    "headers": {
+      "count": 2,
+      "mean": 1.745167188346386,
+      "p50": 1.5500839799642563,
+      "p95": 1.9402503967285156,
+      "p99": 1.9402503967285156
+    },
+    "first_content": {
+      "count": 2,
+      "mean": 380.41485426947474,
+      "p50": 363.4260003454983,
+      "p95": 397.40370819345117,
+      "p99": 397.40370819345117
+    },
+    "completion": {
+      "count": 2,
+      "mean": 414.72208336926997,
+      "p50": 397.6361253298819,
+      "p95": 431.808041408658,
+      "p99": 431.808041408658
+    }
+  },
+  "content_delta_gap_ms": {
+    "count": 1,
+    "mean": 34.22404220327735,
+    "p50": 34.22404220327735,
+    "p95": 34.22404220327735,
+    "p99": 34.22404220327735
+  },
+  "samples": [
+    {
+      "index": 0,
+      "status": "completed",
+      "http_status": 200,
+      "message": null,
+      "usage": {
+        "prompt_tokens": 43,
+        "completion_tokens": 2,
+        "total_tokens": 45
+      },
+      "usage_status": "verified",
+      "content_deltas": 1,
+      "finish_reason": "stop",
+      "timings_ms": {
+        "headers": 1.5500839799642563,
+        "first_content": 363.4260003454983,
+        "completion": 397.6361253298819,
+        "content_delta_gaps": []
+      },
+      "stream_metadata": {
+        "created_policy": "stable",
+        "first_created": 1796303102,
+        "last_created": 1796303102,
+        "created_changes": 0
+      },
+      "request_id": "6253ccaea20047d495814faa25089f45",
+      "elapsed_ms": 397.90312526747584,
+      "case": "capital",
+      "text": "Paris",
+      "reference_match": {
+        "text": true,
+        "usage": true,
+        "finish_reason": true
+      }
+    },
+    {
+      "index": 1,
+      "status": "completed",
+      "http_status": 200,
+      "message": null,
+      "usage": {
+        "prompt_tokens": 43,
+        "completion_tokens": 3,
+        "total_tokens": 46
+      },
+      "usage_status": "verified",
+      "content_deltas": 2,
+      "finish_reason": "stop",
+      "timings_ms": {
+        "headers": 1.9402503967285156,
+        "first_content": 397.40370819345117,
+        "completion": 431.808041408658,
+        "content_delta_gaps": [
+          34.22404220327735
+        ]
+      },
+      "stream_metadata": {
+        "created_policy": "stable",
+        "first_created": 1796303102,
+        "last_created": 1796303102,
+        "created_changes": 0
+      },
+      "request_id": "7d20ced64bd04a5dacbb8af5af71470e",
+      "elapsed_ms": 432.0395002141595,
+      "case": "arithmetic",
+      "text": "12",
+      "reference_match": {
+        "text": true,
+        "usage": true,
+        "finish_reason": true
+      }
+    }
+  ],
+  "workload": "brief",
+  "arrival": null,
+  "observations": [
+    {
+      "elapsed_ms": 1.408291980624199,
+      "active": 0,
+      "queued": 0,
+      "reserved_tokens": 0,
+      "used_tokens": 0,
+      "kv_tensor_bytes": 0
+    },
+    {
+      "elapsed_ms": 103.77566702663898,
+      "active": 1,
+      "queued": 1,
+      "reserved_tokens": 59,
+      "used_tokens": 0,
+      "kv_tensor_bytes": 0
+    },
+    {
+      "elapsed_ms": 206.1732499860227,
+      "active": 2,
+      "queued": 0,
+      "reserved_tokens": 118,
+      "used_tokens": 32,
+      "kv_tensor_bytes": 786432
+    },
+    {
+      "elapsed_ms": 308.78341710194945,
+      "active": 2,
+      "queued": 0,
+      "reserved_tokens": 118,
+      "used_tokens": 64,
+      "kv_tensor_bytes": 1572864
+    },
+    {
+      "elapsed_ms": 411.52175003662705,
+      "active": 1,
+      "queued": 0,
+      "reserved_tokens": 59,
+      "used_tokens": 44,
+      "kv_tensor_bytes": 1081344
+    }
+  ],
+  "executor_before": {
+    "backend": "transformers",
+    "device": "cpu",
+    "dtype": "float32",
+    "tokenization": "model",
+    "context_limit": 32768,
+    "model": "qwen2",
+    "parameter_bytes": 1976131072,
+    "kv_tensor_bytes_after_last_step": 0,
+    "tensor_batching": true,
+    "rowwise_decode": false,
+    "rowwise_decode_linear_calls": 0,
+    "attention_implementation": "sdpa",
+    "forward_calls": 358,
+    "batched_forward_calls": 108,
+    "max_forward_batch_size": 2
+  },
+  "executor_after": {
+    "backend": "transformers",
+    "device": "cpu",
+    "dtype": "float32",
+    "tokenization": "model",
+    "context_limit": 32768,
+    "model": "qwen2",
+    "parameter_bytes": 1976131072,
+    "kv_tensor_bytes_after_last_step": 0,
+    "tensor_batching": true,
+    "rowwise_decode": false,
+    "rowwise_decode_linear_calls": 0,
+    "attention_implementation": "sdpa",
+    "forward_calls": 364,
+    "batched_forward_calls": 109,
+    "max_forward_batch_size": 2
+  },
+  "model": "qwen",
+  "variant": "batch",
+  "repetition": 2,
+  "final": {
+    "active": 0,
+    "queued": 0,
+    "reserved_tokens": 0,
+    "used_tokens": 0,
+    "kv_tensor_bytes": 0
+  },
+  "readiness_rss_bytes": 2357411840,
+  "post_run_rss_bytes": 2623537152,
+  "host_load": [
+    2.27001953125,
+    2.25244140625,
+    2.63330078125
+  ]
+}

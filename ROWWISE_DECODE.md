@@ -69,6 +69,11 @@ capacity is not a physical RAM cap. Floating-point operation grouping can change
 rounding, so tested greedy-token agreement does not guarantee identical answers
 for every model and prompt.
 
+The subsequent [varied-chat study](CHAT_WORKLOADS.md) tests different prompts,
+longer histories, and staggered arrivals with SDPA held constant. Its
+[separate results](benchmarks/chat-workloads/README.md) supplement the counting
+measurements here; the original data remains unchanged.
+
 ## Reproduce the investigation
 
 ```bash
