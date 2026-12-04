@@ -74,6 +74,11 @@ while a longer prompt is active is expected; final cleanup is checked separately
 See [recorded results and interpretation](benchmarks/chat-workloads/README.md)
 for observations and configuration guidance. No default is promoted by this phase.
 
+The following [history-cost investigation](HISTORY_COSTS.md) separates those
+workload costs inside the executor. It has separate controls and
+[recorded findings](benchmarks/history-costs/README.md), without changing the
+HTTP study or inference behavior.
+
 ## Reproduce
 
 Use the existing virtual environment and downloaded checkpoints:

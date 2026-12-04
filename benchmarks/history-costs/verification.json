@@ -1,0 +1,25 @@
+{
+  "date": "2026-12-04",
+  "python_tests_passed": 591,
+  "additional_probe_tests": 9,
+  "instrumented_pairs": 36,
+  "uninstrumented_control_pairs": 36,
+  "sequence_executions": 144,
+  "generated_output_tokens": 2304,
+  "all_direct_reference_token_ids_match": true,
+  "all_final_owned_cache_bytes_and_active_sequences_zero": true,
+  "source_fingerprints_match": true,
+  "runtime_sources_unchanged_from_merged_main": true,
+  "model_files_unchanged": {
+    "smollm2": 10,
+    "qwen": 11
+  },
+  "storage_semantics_confirmed": true,
+  "servers_started": 0,
+  "defaults_unchanged": true,
+  "additional_source_sha256": {
+    "scripts/check_cache_copy_semantics.py": "6dcce2cef09c89e87cbf215b6c1b195664e4e1a148815714de4aee496a3b784d",
+    "tests/test_history_cost_probe.py": "3314944362f17230759c81273de42109c21aeb44730f29085c57926eb5c826b4"
+  },
+  "scope": "Offline fixed pair, budget-32 planner and 16-token caps; instrumented spans are not HTTP latency or peak RAM. No copy optimization implemented."
+}

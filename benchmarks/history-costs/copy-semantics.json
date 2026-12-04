@@ -1,0 +1,45 @@
+{
+  "scope": "tiny CPU float32 storage observation; not model timing, memory peaks, or bus traffic",
+  "torch": "2.14.1",
+  "transformers": "4.57.6",
+  "input_shape": [
+    1,
+    2,
+    2,
+    4
+  ],
+  "zero_width_pad": {
+    "values_equal": true,
+    "distinct_storage": true
+  },
+  "legacy_conversion": {
+    "values_equal": true,
+    "keys_distinct_storage": true,
+    "values_distinct_storage": true,
+    "cat_calls": [
+      {
+        "input_numels": [
+          0,
+          16
+        ],
+        "output_numel": 16,
+        "output_bytes": 64,
+        "shares_storage_with_nonempty_input": false
+      },
+      {
+        "input_numels": [
+          0,
+          16
+        ],
+        "output_numel": 16,
+        "output_bytes": 64,
+        "shares_storage_with_nonempty_input": false
+      }
+    ]
+  },
+  "installed_source_sha256": {
+    "DynamicCache.from_legacy_cache": "c3412c2750202a72c08432cf265182c1e0652e98faf1891f210c59a6b3f9a12f",
+    "DynamicLayer.update": "41d28abd0725d4a8a671d4dabc9f77867ecf85ee99ae40fd33167c77588f17fa"
+  },
+  "primary_source": "https://github.com/huggingface/transformers/blob/v4.57.6/src/transformers/cache_utils.py"
+}

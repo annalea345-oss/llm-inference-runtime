@@ -18,6 +18,8 @@ An [experimental rowwise CPU projection option](ROWWISE_DECODE.md) targets the
 small two-request matrix operations identified by those profiles.
 A [varied-chat comparison](CHAT_WORKLOADS.md) checks those options with short
 questions, coding/explanations, longer histories, and observed staggered arrivals.
+A subsequent [history-cost diagnostic](HISTORY_COSTS.md) separates model work
+from outer cache packing, splitting, and conversion costs.
 
 ## Run it
 
@@ -436,6 +438,7 @@ Work in small milestones, preserving a runnable server and recording results in
 | 21 — CPU operator profiling and optional SDPA (implemented) | Shape-aware CPU profiles, attention/thread screening, explicit attention selection, and independent eager references | [Guide](CPU_TUNING.md); [recorded comparison](benchmarks/cpu-attention/README.md); eager/unbatched defaults unchanged |
 | 22 — Experimental rowwise CPU projections (implemented) | Two single-row Linear calculations inside shared two-request forwards; unchanged cache ownership and explicit activation | [Guide](ROWWISE_DECODE.md); [HTTP comparison and profiles](benchmarks/rowwise-decode/README.md); defaults unchanged |
 | 23 — Varied chat workload comparison (complete) | Full-history chat streams, observed late arrivals, direct-model agreement, latency/throughput and sampled memory across CPU modes | [Protocol](CHAT_WORKLOADS.md); [repeated results](benchmarks/chat-workloads/README.md); inference defaults unchanged |
+| 24 — History and KV-copy diagnostics (complete) | Phase-aware model/pack/unpack timing, explicit outer tensor-call accounting, paired controls, and library storage checks | [Protocol](HISTORY_COSTS.md); [findings](benchmarks/history-costs/README.md); no inference/default change |
 
 Continuous batching was prioritized before the measurement milestone at user
 request; simulated KV-cache accounting and measurements followed. Recorded

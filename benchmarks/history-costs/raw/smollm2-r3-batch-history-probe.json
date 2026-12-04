@@ -1,0 +1,1903 @@
+{
+  "instrumented": true,
+  "prompt_tokens": [
+    674,
+    690
+  ],
+  "generated_token_ids": [
+    [
+      5425,
+      9282,
+      5033,
+      314,
+      253,
+      10048,
+      913,
+      6680,
+      30,
+      1046,
+      868,
+      2545,
+      260,
+      1867,
+      7037,
+      288
+    ],
+    [
+      5425,
+      9282,
+      5033,
+      314,
+      253,
+      725,
+      2779,
+      8764,
+      30,
+      1046,
+      868,
+      2545,
+      357,
+      1867,
+      288,
+      2381
+    ]
+  ],
+  "generated_ids_sha256": "18a11f54dfd1a794f0918385e375455ac5a8eee5b0b4649f042223351d6f7b66",
+  "pair_wall_ms": 3315.249082632363,
+  "execute_wall_ms": 3314.064004458487,
+  "samples": [
+    {
+      "phases": [
+        "prefill"
+      ],
+      "prefill_tokens": 32,
+      "decode_tokens": 0,
+      "execute_ms": 26.52687532827258,
+      "cache_bytes_before": 0,
+      "cache_bytes_after": 1474560,
+      "forwards": [
+        {
+          "phase": "prefill",
+          "calls": 1,
+          "pack_ms": 0.022790860384702682,
+          "model_ms": 26.421749964356422,
+          "unpack_ms": 0.05516689270734787,
+          "rows": 1,
+          "width": 32
+        }
+      ],
+      "outer_tensor_operations": []
+    },
+    {
+      "phases": [
+        "prefill"
+      ],
+      "prefill_tokens": 32,
+      "decode_tokens": 0,
+      "execute_ms": 25.32004239037633,
+      "cache_bytes_before": 1474560,
+      "cache_bytes_after": 2949120,
+      "forwards": [
+        {
+          "phase": "prefill",
+          "calls": 1,
+          "pack_ms": 0.022042077034711838,
+          "model_ms": 25.200541131198406,
+          "unpack_ms": 0.05420902743935585,
+          "rows": 1,
+          "width": 32
+        }
+      ],
+      "outer_tensor_operations": []
+    },
+    {
+      "phases": [
+        "prefill"
+      ],
+      "prefill_tokens": 32,
+      "decode_tokens": 0,
+      "execute_ms": 33.453207928687334,
+      "cache_bytes_before": 2949120,
+      "cache_bytes_after": 4423680,
+      "forwards": [
+        {
+          "phase": "prefill",
+          "calls": 1,
+          "pack_ms": 0.022790860384702682,
+          "model_ms": 33.333417028188705,
+          "unpack_ms": 0.053625088185071945,
+          "rows": 1,
+          "width": 32
+        }
+      ],
+      "outer_tensor_operations": []
+    },
+    {
+      "phases": [
+        "prefill"
+      ],
+      "prefill_tokens": 32,
+      "decode_tokens": 0,
+      "execute_ms": 45.28637509793043,
+      "cache_bytes_before": 4423680,
+      "cache_bytes_after": 5898240,
+      "forwards": [
+        {
+          "phase": "prefill",
+          "calls": 1,
+          "pack_ms": 0.02483278512954712,
+          "model_ms": 45.16454180702567,
+          "unpack_ms": 0.05337502807378769,
+          "rows": 1,
+          "width": 32
+        }
+      ],
+      "outer_tensor_operations": []
+    },
+    {
+      "phases": [
+        "prefill"
+      ],
+      "prefill_tokens": 32,
+      "decode_tokens": 0,
+      "execute_ms": 51.710791885852814,
+      "cache_bytes_before": 5898240,
+      "cache_bytes_after": 7372800,
+      "forwards": [
+        {
+          "phase": "prefill",
+          "calls": 1,
+          "pack_ms": 0.02504093572497368,
+          "model_ms": 51.58129194751382,
+          "unpack_ms": 0.05812523886561394,
+          "rows": 1,
+          "width": 32
+        }
+      ],
+      "outer_tensor_operations": []
+    },
+    {
+      "phases": [
+        "prefill"
+      ],
+      "prefill_tokens": 32,
+      "decode_tokens": 0,
+      "execute_ms": 66.21100008487701,
+      "cache_bytes_before": 7372800,
+      "cache_bytes_after": 8847360,
+      "forwards": [
+        {
+          "phase": "prefill",
+          "calls": 1,
+          "pack_ms": 0.02833409234881401,
+          "model_ms": 66.07950013130903,
+          "unpack_ms": 0.05820766091346741,
+          "rows": 1,
+          "width": 32
+        }
+      ],
+      "outer_tensor_operations": []
+    },
+    {
+      "phases": [
+        "prefill"
+      ],
+      "prefill_tokens": 32,
+      "decode_tokens": 0,
+      "execute_ms": 59.60858287289739,
+      "cache_bytes_before": 8847360,
+      "cache_bytes_after": 10321920,
+      "forwards": [
+        {
+          "phase": "prefill",
+          "calls": 1,
+          "pack_ms": 0.02533290535211563,
+          "model_ms": 59.48495911434293,
+          "unpack_ms": 0.05354126915335655,
+          "rows": 1,
+          "width": 32
+        }
+      ],
+      "outer_tensor_operations": []
+    },
+    {
+      "phases": [
+        "prefill"
+      ],
+      "prefill_tokens": 32,
+      "decode_tokens": 0,
+      "execute_ms": 58.66550002247095,
+      "cache_bytes_before": 10321920,
+      "cache_bytes_after": 11796480,
+      "forwards": [
+        {
+          "phase": "prefill",
+          "calls": 1,
+          "pack_ms": 0.024292152374982834,
+          "model_ms": 58.54395776987076,
+          "unpack_ms": 0.05441717803478241,
+          "rows": 1,
+          "width": 32
+        }
+      ],
+      "outer_tensor_operations": []
+    },
+    {
+      "phases": [
+        "prefill"
+      ],
+      "prefill_tokens": 32,
+      "decode_tokens": 0,
+      "execute_ms": 56.58691702410579,
+      "cache_bytes_before": 11796480,
+      "cache_bytes_after": 13271040,
+      "forwards": [
+        {
+          "phase": "prefill",
+          "calls": 1,
+          "pack_ms": 0.026458874344825745,
+          "model_ms": 56.461000349372625,
+          "unpack_ms": 0.05433289334177971,
+          "rows": 1,
+          "width": 32
+        }
+      ],
+      "outer_tensor_operations": []
+    },
+    {
+      "phases": [
+        "prefill"
+      ],
+      "prefill_tokens": 32,
+      "decode_tokens": 0,
+      "execute_ms": 47.52312507480383,
+      "cache_bytes_before": 13271040,
+      "cache_bytes_after": 14745600,
+      "forwards": [
+        {
+          "phase": "prefill",
+          "calls": 1,
+          "pack_ms": 0.024999957531690598,
+          "model_ms": 47.401334159076214,
+          "unpack_ms": 0.053999945521354675,
+          "rows": 1,
+          "width": 32
+        }
+      ],
+      "outer_tensor_operations": []
+    },
+    {
+      "phases": [
+        "prefill"
+      ],
+      "prefill_tokens": 32,
+      "decode_tokens": 0,
+      "execute_ms": 47.653124667704105,
+      "cache_bytes_before": 14745600,
+      "cache_bytes_after": 16220160,
+      "forwards": [
+        {
+          "phase": "prefill",
+          "calls": 1,
+          "pack_ms": 0.021958258002996445,
+          "model_ms": 47.5379996933043,
+          "unpack_ms": 0.05241716280579567,
+          "rows": 1,
+          "width": 32
+        }
+      ],
+      "outer_tensor_operations": []
+    },
+    {
+      "phases": [
+        "prefill"
+      ],
+      "prefill_tokens": 32,
+      "decode_tokens": 0,
+      "execute_ms": 48.39262505993247,
+      "cache_bytes_before": 16220160,
+      "cache_bytes_after": 17694720,
+      "forwards": [
+        {
+          "phase": "prefill",
+          "calls": 1,
+          "pack_ms": 0.022040680050849915,
+          "model_ms": 48.27387537807226,
+          "unpack_ms": 0.053291674703359604,
+          "rows": 1,
+          "width": 32
+        }
+      ],
+      "outer_tensor_operations": []
+    },
+    {
+      "phases": [
+        "prefill"
+      ],
+      "prefill_tokens": 32,
+      "decode_tokens": 0,
+      "execute_ms": 52.793958224356174,
+      "cache_bytes_before": 17694720,
+      "cache_bytes_after": 19169280,
+      "forwards": [
+        {
+          "phase": "prefill",
+          "calls": 1,
+          "pack_ms": 0.025041867047548294,
+          "model_ms": 52.67333332449198,
+          "unpack_ms": 0.05320785567164421,
+          "rows": 1,
+          "width": 32
+        }
+      ],
+      "outer_tensor_operations": []
+    },
+    {
+      "phases": [
+        "prefill"
+      ],
+      "prefill_tokens": 32,
+      "decode_tokens": 0,
+      "execute_ms": 52.609290927648544,
+      "cache_bytes_before": 19169280,
+      "cache_bytes_after": 20643840,
+      "forwards": [
+        {
+          "phase": "prefill",
+          "calls": 1,
+          "pack_ms": 0.024333130568265915,
+          "model_ms": 52.49220784753561,
+          "unpack_ms": 0.05191704258322716,
+          "rows": 1,
+          "width": 32
+        }
+      ],
+      "outer_tensor_operations": []
+    },
+    {
+      "phases": [
+        "prefill"
+      ],
+      "prefill_tokens": 32,
+      "decode_tokens": 0,
+      "execute_ms": 55.837541818618774,
+      "cache_bytes_before": 20643840,
+      "cache_bytes_after": 22118400,
+      "forwards": [
+        {
+          "phase": "prefill",
+          "calls": 1,
+          "pack_ms": 0.024124979972839355,
+          "model_ms": 55.71770807728171,
+          "unpack_ms": 0.05366699770092964,
+          "rows": 1,
+          "width": 32
+        }
+      ],
+      "outer_tensor_operations": []
+    },
+    {
+      "phases": [
+        "prefill"
+      ],
+      "prefill_tokens": 32,
+      "decode_tokens": 0,
+      "execute_ms": 43.493582867085934,
+      "cache_bytes_before": 22118400,
+      "cache_bytes_after": 23592960,
+      "forwards": [
+        {
+          "phase": "prefill",
+          "calls": 1,
+          "pack_ms": 0.02437504008412361,
+          "model_ms": 43.37212489917874,
+          "unpack_ms": 0.05479203537106514,
+          "rows": 1,
+          "width": 32
+        }
+      ],
+      "outer_tensor_operations": []
+    },
+    {
+      "phases": [
+        "prefill"
+      ],
+      "prefill_tokens": 32,
+      "decode_tokens": 0,
+      "execute_ms": 47.43550019338727,
+      "cache_bytes_before": 23592960,
+      "cache_bytes_after": 25067520,
+      "forwards": [
+        {
+          "phase": "prefill",
+          "calls": 1,
+          "pack_ms": 0.024250242859125137,
+          "model_ms": 47.31495771557093,
+          "unpack_ms": 0.054292380809783936,
+          "rows": 1,
+          "width": 32
+        }
+      ],
+      "outer_tensor_operations": []
+    },
+    {
+      "phases": [
+        "prefill"
+      ],
+      "prefill_tokens": 32,
+      "decode_tokens": 0,
+      "execute_ms": 59.19562513008714,
+      "cache_bytes_before": 25067520,
+      "cache_bytes_after": 26542080,
+      "forwards": [
+        {
+          "phase": "prefill",
+          "calls": 1,
+          "pack_ms": 0.023624859750270844,
+          "model_ms": 59.075333178043365,
+          "unpack_ms": 0.054166652262210846,
+          "rows": 1,
+          "width": 32
+        }
+      ],
+      "outer_tensor_operations": []
+    },
+    {
+      "phases": [
+        "prefill"
+      ],
+      "prefill_tokens": 32,
+      "decode_tokens": 0,
+      "execute_ms": 59.51800011098385,
+      "cache_bytes_before": 26542080,
+      "cache_bytes_after": 28016640,
+      "forwards": [
+        {
+          "phase": "prefill",
+          "calls": 1,
+          "pack_ms": 0.026875175535678864,
+          "model_ms": 59.39454212784767,
+          "unpack_ms": 0.05362462252378464,
+          "rows": 1,
+          "width": 32
+        }
+      ],
+      "outer_tensor_operations": []
+    },
+    {
+      "phases": [
+        "prefill"
+      ],
+      "prefill_tokens": 32,
+      "decode_tokens": 0,
+      "execute_ms": 56.937333196401596,
+      "cache_bytes_before": 28016640,
+      "cache_bytes_after": 29491200,
+      "forwards": [
+        {
+          "phase": "prefill",
+          "calls": 1,
+          "pack_ms": 0.024207867681980133,
+          "model_ms": 56.820041965693235,
+          "unpack_ms": 0.05245814099907875,
+          "rows": 1,
+          "width": 32
+        }
+      ],
+      "outer_tensor_operations": []
+    },
+    {
+      "phases": [
+        "prefill"
+      ],
+      "prefill_tokens": 32,
+      "decode_tokens": 0,
+      "execute_ms": 57.64933302998543,
+      "cache_bytes_before": 29491200,
+      "cache_bytes_after": 30965760,
+      "forwards": [
+        {
+          "phase": "prefill",
+          "calls": 1,
+          "pack_ms": 0.02350006252527237,
+          "model_ms": 57.53287486732006,
+          "unpack_ms": 0.05295919254422188,
+          "rows": 1,
+          "width": 32
+        }
+      ],
+      "outer_tensor_operations": []
+    },
+    {
+      "phases": [
+        "prefill"
+      ],
+      "prefill_tokens": 32,
+      "decode_tokens": 0,
+      "execute_ms": 57.57716717198491,
+      "cache_bytes_before": 30965760,
+      "cache_bytes_after": 32440320,
+      "forwards": [
+        {
+          "phase": "prefill",
+          "calls": 1,
+          "pack_ms": 0.02462463453412056,
+          "model_ms": 57.457291055470705,
+          "unpack_ms": 0.05287490785121918,
+          "rows": 1,
+          "width": 32
+        }
+      ],
+      "outer_tensor_operations": []
+    },
+    {
+      "phases": [
+        "prefill"
+      ],
+      "prefill_tokens": 32,
+      "decode_tokens": 0,
+      "execute_ms": 57.556250132620335,
+      "cache_bytes_before": 32440320,
+      "cache_bytes_after": 33914880,
+      "forwards": [
+        {
+          "phase": "prefill",
+          "calls": 1,
+          "pack_ms": 0.025041867047548294,
+          "model_ms": 57.431625202298164,
+          "unpack_ms": 0.057165976613759995,
+          "rows": 1,
+          "width": 32
+        }
+      ],
+      "outer_tensor_operations": []
+    },
+    {
+      "phases": [
+        "prefill"
+      ],
+      "prefill_tokens": 32,
+      "decode_tokens": 0,
+      "execute_ms": 60.031792148947716,
+      "cache_bytes_before": 33914880,
+      "cache_bytes_after": 35389440,
+      "forwards": [
+        {
+          "phase": "prefill",
+          "calls": 1,
+          "pack_ms": 0.025374814867973328,
+          "model_ms": 59.91029134020209,
+          "unpack_ms": 0.052374787628650665,
+          "rows": 1,
+          "width": 32
+        }
+      ],
+      "outer_tensor_operations": []
+    },
+    {
+      "phases": [
+        "prefill"
+      ],
+      "prefill_tokens": 32,
+      "decode_tokens": 0,
+      "execute_ms": 58.33558365702629,
+      "cache_bytes_before": 35389440,
+      "cache_bytes_after": 36864000,
+      "forwards": [
+        {
+          "phase": "prefill",
+          "calls": 1,
+          "pack_ms": 0.024584122002124786,
+          "model_ms": 58.21491591632366,
+          "unpack_ms": 0.05574990063905716,
+          "rows": 1,
+          "width": 32
+        }
+      ],
+      "outer_tensor_operations": []
+    },
+    {
+      "phases": [
+        "prefill"
+      ],
+      "prefill_tokens": 32,
+      "decode_tokens": 0,
+      "execute_ms": 56.92554218694568,
+      "cache_bytes_before": 36864000,
+      "cache_bytes_after": 38338560,
+      "forwards": [
+        {
+          "phase": "prefill",
+          "calls": 1,
+          "pack_ms": 0.024124979972839355,
+          "model_ms": 56.80591706186533,
+          "unpack_ms": 0.052916817367076874,
+          "rows": 1,
+          "width": 32
+        }
+      ],
+      "outer_tensor_operations": []
+    },
+    {
+      "phases": [
+        "prefill"
+      ],
+      "prefill_tokens": 32,
+      "decode_tokens": 0,
+      "execute_ms": 59.037333354353905,
+      "cache_bytes_before": 38338560,
+      "cache_bytes_after": 39813120,
+      "forwards": [
+        {
+          "phase": "prefill",
+          "calls": 1,
+          "pack_ms": 0.024625100195407867,
+          "model_ms": 58.912291657179594,
+          "unpack_ms": 0.05741603672504425,
+          "rows": 1,
+          "width": 32
+        }
+      ],
+      "outer_tensor_operations": []
+    },
+    {
+      "phases": [
+        "prefill"
+      ],
+      "prefill_tokens": 32,
+      "decode_tokens": 0,
+      "execute_ms": 58.11395775526762,
+      "cache_bytes_before": 39813120,
+      "cache_bytes_after": 41287680,
+      "forwards": [
+        {
+          "phase": "prefill",
+          "calls": 1,
+          "pack_ms": 0.02666562795639038,
+          "model_ms": 57.99104226753116,
+          "unpack_ms": 0.0539170578122139,
+          "rows": 1,
+          "width": 32
+        }
+      ],
+      "outer_tensor_operations": []
+    },
+    {
+      "phases": [
+        "prefill"
+      ],
+      "prefill_tokens": 32,
+      "decode_tokens": 0,
+      "execute_ms": 58.086959179490805,
+      "cache_bytes_before": 41287680,
+      "cache_bytes_after": 42762240,
+      "forwards": [
+        {
+          "phase": "prefill",
+          "calls": 1,
+          "pack_ms": 0.029333867132663727,
+          "model_ms": 57.96412471681833,
+          "unpack_ms": 0.05350029096007347,
+          "rows": 1,
+          "width": 32
+        }
+      ],
+      "outer_tensor_operations": []
+    },
+    {
+      "phases": [
+        "prefill"
+      ],
+      "prefill_tokens": 32,
+      "decode_tokens": 0,
+      "execute_ms": 59.481458738446236,
+      "cache_bytes_before": 42762240,
+      "cache_bytes_after": 44236800,
+      "forwards": [
+        {
+          "phase": "prefill",
+          "calls": 1,
+          "pack_ms": 0.030416063964366913,
+          "model_ms": 59.3577497638762,
+          "unpack_ms": 0.05262531340122223,
+          "rows": 1,
+          "width": 32
+        }
+      ],
+      "outer_tensor_operations": []
+    },
+    {
+      "phases": [
+        "prefill"
+      ],
+      "prefill_tokens": 32,
+      "decode_tokens": 0,
+      "execute_ms": 57.80066689476371,
+      "cache_bytes_before": 44236800,
+      "cache_bytes_after": 45711360,
+      "forwards": [
+        {
+          "phase": "prefill",
+          "calls": 1,
+          "pack_ms": 0.024916138499975204,
+          "model_ms": 57.68024967983365,
+          "unpack_ms": 0.0539170578122139,
+          "rows": 1,
+          "width": 32
+        }
+      ],
+      "outer_tensor_operations": []
+    },
+    {
+      "phases": [
+        "prefill"
+      ],
+      "prefill_tokens": 32,
+      "decode_tokens": 0,
+      "execute_ms": 61.812833417207,
+      "cache_bytes_before": 45711360,
+      "cache_bytes_after": 47185920,
+      "forwards": [
+        {
+          "phase": "prefill",
+          "calls": 1,
+          "pack_ms": 0.024541281163692474,
+          "model_ms": 61.69312493875623,
+          "unpack_ms": 0.05324976518750191,
+          "rows": 1,
+          "width": 32
+        }
+      ],
+      "outer_tensor_operations": []
+    },
+    {
+      "phases": [
+        "prefill"
+      ],
+      "prefill_tokens": 32,
+      "decode_tokens": 0,
+      "execute_ms": 56.939416099339724,
+      "cache_bytes_before": 47185920,
+      "cache_bytes_after": 48660480,
+      "forwards": [
+        {
+          "phase": "prefill",
+          "calls": 1,
+          "pack_ms": 0.025333836674690247,
+          "model_ms": 56.81749992072582,
+          "unpack_ms": 0.0538751482963562,
+          "rows": 1,
+          "width": 32
+        }
+      ],
+      "outer_tensor_operations": []
+    },
+    {
+      "phases": [
+        "prefill"
+      ],
+      "prefill_tokens": 32,
+      "decode_tokens": 0,
+      "execute_ms": 55.288208182901144,
+      "cache_bytes_before": 48660480,
+      "cache_bytes_after": 50135040,
+      "forwards": [
+        {
+          "phase": "prefill",
+          "calls": 1,
+          "pack_ms": 0.025208108127117157,
+          "model_ms": 55.16800004988909,
+          "unpack_ms": 0.055042095482349396,
+          "rows": 1,
+          "width": 32
+        }
+      ],
+      "outer_tensor_operations": []
+    },
+    {
+      "phases": [
+        "prefill"
+      ],
+      "prefill_tokens": 32,
+      "decode_tokens": 0,
+      "execute_ms": 60.52437471225858,
+      "cache_bytes_before": 50135040,
+      "cache_bytes_after": 51609600,
+      "forwards": [
+        {
+          "phase": "prefill",
+          "calls": 1,
+          "pack_ms": 0.0249580480158329,
+          "model_ms": 60.4007919318974,
+          "unpack_ms": 0.057165976613759995,
+          "rows": 1,
+          "width": 32
+        }
+      ],
+      "outer_tensor_operations": []
+    },
+    {
+      "phases": [
+        "prefill"
+      ],
+      "prefill_tokens": 32,
+      "decode_tokens": 0,
+      "execute_ms": 58.311667293310165,
+      "cache_bytes_before": 51609600,
+      "cache_bytes_after": 53084160,
+      "forwards": [
+        {
+          "phase": "prefill",
+          "calls": 1,
+          "pack_ms": 0.026958994567394257,
+          "model_ms": 58.1903331913054,
+          "unpack_ms": 0.0538327731192112,
+          "rows": 1,
+          "width": 32
+        }
+      ],
+      "outer_tensor_operations": []
+    },
+    {
+      "phases": [
+        "prefill"
+      ],
+      "prefill_tokens": 32,
+      "decode_tokens": 0,
+      "execute_ms": 58.544499799609184,
+      "cache_bytes_before": 53084160,
+      "cache_bytes_after": 54558720,
+      "forwards": [
+        {
+          "phase": "prefill",
+          "calls": 1,
+          "pack_ms": 0.023457687348127365,
+          "model_ms": 58.42866702005267,
+          "unpack_ms": 0.05204183980822563,
+          "rows": 1,
+          "width": 32
+        }
+      ],
+      "outer_tensor_operations": []
+    },
+    {
+      "phases": [
+        "prefill"
+      ],
+      "prefill_tokens": 32,
+      "decode_tokens": 0,
+      "execute_ms": 57.66391661018133,
+      "cache_bytes_before": 54558720,
+      "cache_bytes_after": 56033280,
+      "forwards": [
+        {
+          "phase": "prefill",
+          "calls": 1,
+          "pack_ms": 0.024042092263698578,
+          "model_ms": 57.545583229511976,
+          "unpack_ms": 0.05420902743935585,
+          "rows": 1,
+          "width": 32
+        }
+      ],
+      "outer_tensor_operations": []
+    },
+    {
+      "phases": [
+        "prefill"
+      ],
+      "prefill_tokens": 32,
+      "decode_tokens": 0,
+      "execute_ms": 61.480625066906214,
+      "cache_bytes_before": 56033280,
+      "cache_bytes_after": 57507840,
+      "forwards": [
+        {
+          "phase": "prefill",
+          "calls": 1,
+          "pack_ms": 0.02354104071855545,
+          "model_ms": 61.36158388108015,
+          "unpack_ms": 0.05333311855792999,
+          "rows": 1,
+          "width": 32
+        }
+      ],
+      "outer_tensor_operations": []
+    },
+    {
+      "phases": [
+        "prefill"
+      ],
+      "prefill_tokens": 32,
+      "decode_tokens": 0,
+      "execute_ms": 58.35566623136401,
+      "cache_bytes_before": 57507840,
+      "cache_bytes_after": 58982400,
+      "forwards": [
+        {
+          "phase": "prefill",
+          "calls": 1,
+          "pack_ms": 0.02604164183139801,
+          "model_ms": 58.23495797812939,
+          "unpack_ms": 0.052667222917079926,
+          "rows": 1,
+          "width": 32
+        }
+      ],
+      "outer_tensor_operations": []
+    },
+    {
+      "phases": [
+        "prefill"
+      ],
+      "prefill_tokens": 32,
+      "decode_tokens": 0,
+      "execute_ms": 60.130458790808916,
+      "cache_bytes_before": 58982400,
+      "cache_bytes_after": 60456960,
+      "forwards": [
+        {
+          "phase": "prefill",
+          "calls": 1,
+          "pack_ms": 0.025208108127117157,
+          "model_ms": 60.012041591107845,
+          "unpack_ms": 0.05191704258322716,
+          "rows": 1,
+          "width": 32
+        }
+      ],
+      "outer_tensor_operations": []
+    },
+    {
+      "phases": [
+        "prefill"
+      ],
+      "prefill_tokens": 32,
+      "decode_tokens": 0,
+      "execute_ms": 62.911707907915115,
+      "cache_bytes_before": 60456960,
+      "cache_bytes_after": 61931520,
+      "forwards": [
+        {
+          "phase": "prefill",
+          "calls": 1,
+          "pack_ms": 0.025375280529260635,
+          "model_ms": 62.79266672208905,
+          "unpack_ms": 0.05237525328993797,
+          "rows": 1,
+          "width": 32
+        }
+      ],
+      "outer_tensor_operations": []
+    },
+    {
+      "phases": [
+        "prefill",
+        "prefill"
+      ],
+      "prefill_tokens": 20,
+      "decode_tokens": 0,
+      "execute_ms": 66.2380838766694,
+      "cache_bytes_before": 61931520,
+      "cache_bytes_after": 62853120,
+      "forwards": [
+        {
+          "phase": "prefill",
+          "calls": 1,
+          "pack_ms": 9.755125269293785,
+          "model_ms": 47.40975005552173,
+          "unpack_ms": 9.04095871374011,
+          "rows": 2,
+          "width": 18
+        }
+      ],
+      "outer_tensor_operations": [
+        {
+          "phase": "prefill",
+          "stage": "pack",
+          "operation": "pad",
+          "calls": 120,
+          "ms": 2.0498367957770824,
+          "output_bytes": 61931520,
+          "zero_pad_calls": 120
+        },
+        {
+          "phase": "prefill",
+          "stage": "pack",
+          "operation": "cat",
+          "calls": 120,
+          "ms": 6.718338001519442,
+          "output_bytes": 123863040,
+          "zero_pad_calls": 0
+        },
+        {
+          "phase": "prefill",
+          "stage": "unpack",
+          "operation": "cat",
+          "calls": 240,
+          "ms": 6.919795647263527,
+          "output_bytes": 125706240,
+          "zero_pad_calls": 0
+        }
+      ]
+    },
+    {
+      "phases": [
+        "decode",
+        "decode"
+      ],
+      "prefill_tokens": 0,
+      "decode_tokens": 2,
+      "execute_ms": 76.81729225441813,
+      "cache_bytes_before": 62853120,
+      "cache_bytes_after": 62945280,
+      "forwards": [
+        {
+          "phase": "decode",
+          "calls": 1,
+          "pack_ms": 9.27816703915596,
+          "model_ms": 57.410750072449446,
+          "unpack_ms": 10.056416969746351,
+          "rows": 2,
+          "width": 1
+        }
+      ],
+      "outer_tensor_operations": [
+        {
+          "phase": "decode",
+          "stage": "pack",
+          "operation": "pad",
+          "calls": 120,
+          "ms": 2.623125445097685,
+          "output_bytes": 63590400,
+          "zero_pad_calls": 60
+        },
+        {
+          "phase": "decode",
+          "stage": "pack",
+          "operation": "cat",
+          "calls": 120,
+          "ms": 6.028420757502317,
+          "output_bytes": 127180800,
+          "zero_pad_calls": 0
+        },
+        {
+          "phase": "decode",
+          "stage": "unpack",
+          "operation": "cat",
+          "calls": 240,
+          "ms": 7.051042281091213,
+          "output_bytes": 125890560,
+          "zero_pad_calls": 0
+        }
+      ]
+    },
+    {
+      "phases": [
+        "decode",
+        "decode"
+      ],
+      "prefill_tokens": 0,
+      "decode_tokens": 2,
+      "execute_ms": 55.70058384910226,
+      "cache_bytes_before": 62945280,
+      "cache_bytes_after": 63037440,
+      "forwards": [
+        {
+          "phase": "decode",
+          "calls": 1,
+          "pack_ms": 9.800707921385765,
+          "model_ms": 36.226124968379736,
+          "unpack_ms": 9.600041899830103,
+          "rows": 2,
+          "width": 1
+        }
+      ],
+      "outer_tensor_operations": [
+        {
+          "phase": "decode",
+          "stage": "pack",
+          "operation": "pad",
+          "calls": 120,
+          "ms": 2.5379639118909836,
+          "output_bytes": 63682560,
+          "zero_pad_calls": 60
+        },
+        {
+          "phase": "decode",
+          "stage": "pack",
+          "operation": "cat",
+          "calls": 120,
+          "ms": 6.742662284523249,
+          "output_bytes": 127365120,
+          "zero_pad_calls": 0
+        },
+        {
+          "phase": "decode",
+          "stage": "unpack",
+          "operation": "cat",
+          "calls": 240,
+          "ms": 6.830458529293537,
+          "output_bytes": 126074880,
+          "zero_pad_calls": 0
+        }
+      ]
+    },
+    {
+      "phases": [
+        "decode",
+        "decode"
+      ],
+      "prefill_tokens": 0,
+      "decode_tokens": 2,
+      "execute_ms": 67.45750037953258,
+      "cache_bytes_before": 63037440,
+      "cache_bytes_after": 63129600,
+      "forwards": [
+        {
+          "phase": "decode",
+          "calls": 1,
+          "pack_ms": 9.012292139232159,
+          "model_ms": 48.86308265849948,
+          "unpack_ms": 9.512375108897686,
+          "rows": 2,
+          "width": 1
+        }
+      ],
+      "outer_tensor_operations": [
+        {
+          "phase": "decode",
+          "stage": "pack",
+          "operation": "pad",
+          "calls": 120,
+          "ms": 2.5461679324507713,
+          "output_bytes": 63774720,
+          "zero_pad_calls": 60
+        },
+        {
+          "phase": "decode",
+          "stage": "pack",
+          "operation": "cat",
+          "calls": 120,
+          "ms": 5.924505647271872,
+          "output_bytes": 127549440,
+          "zero_pad_calls": 0
+        },
+        {
+          "phase": "decode",
+          "stage": "unpack",
+          "operation": "cat",
+          "calls": 240,
+          "ms": 6.582544185221195,
+          "output_bytes": 126259200,
+          "zero_pad_calls": 0
+        }
+      ]
+    },
+    {
+      "phases": [
+        "decode",
+        "decode"
+      ],
+      "prefill_tokens": 0,
+      "decode_tokens": 2,
+      "execute_ms": 65.76366676017642,
+      "cache_bytes_before": 63129600,
+      "cache_bytes_after": 63221760,
+      "forwards": [
+        {
+          "phase": "decode",
+          "calls": 1,
+          "pack_ms": 8.575415704399347,
+          "model_ms": 48.308917321264744,
+          "unpack_ms": 8.810000028461218,
+          "rows": 2,
+          "width": 1
+        }
+      ],
+      "outer_tensor_operations": [
+        {
+          "phase": "decode",
+          "stage": "pack",
+          "operation": "pad",
+          "calls": 120,
+          "ms": 2.54270201548934,
+          "output_bytes": 63866880,
+          "zero_pad_calls": 60
+        },
+        {
+          "phase": "decode",
+          "stage": "pack",
+          "operation": "cat",
+          "calls": 120,
+          "ms": 5.531705915927887,
+          "output_bytes": 127733760,
+          "zero_pad_calls": 0
+        },
+        {
+          "phase": "decode",
+          "stage": "unpack",
+          "operation": "cat",
+          "calls": 240,
+          "ms": 7.046162616461515,
+          "output_bytes": 126443520,
+          "zero_pad_calls": 0
+        }
+      ]
+    },
+    {
+      "phases": [
+        "decode",
+        "decode"
+      ],
+      "prefill_tokens": 0,
+      "decode_tokens": 2,
+      "execute_ms": 71.19841687381268,
+      "cache_bytes_before": 63221760,
+      "cache_bytes_after": 63313920,
+      "forwards": [
+        {
+          "phase": "decode",
+          "calls": 1,
+          "pack_ms": 8.306958712637424,
+          "model_ms": 54.25062496215105,
+          "unpack_ms": 8.56987526640296,
+          "rows": 2,
+          "width": 1
+        }
+      ],
+      "outer_tensor_operations": [
+        {
+          "phase": "decode",
+          "stage": "pack",
+          "operation": "pad",
+          "calls": 120,
+          "ms": 2.5596609339118004,
+          "output_bytes": 63959040,
+          "zero_pad_calls": 60
+        },
+        {
+          "phase": "decode",
+          "stage": "pack",
+          "operation": "cat",
+          "calls": 120,
+          "ms": 5.2474625408649445,
+          "output_bytes": 127918080,
+          "zero_pad_calls": 0
+        },
+        {
+          "phase": "decode",
+          "stage": "unpack",
+          "operation": "cat",
+          "calls": 240,
+          "ms": 6.845623254776001,
+          "output_bytes": 126627840,
+          "zero_pad_calls": 0
+        }
+      ]
+    },
+    {
+      "phases": [
+        "decode",
+        "decode"
+      ],
+      "prefill_tokens": 0,
+      "decode_tokens": 2,
+      "execute_ms": 60.144083108752966,
+      "cache_bytes_before": 63313920,
+      "cache_bytes_after": 63406080,
+      "forwards": [
+        {
+          "phase": "decode",
+          "calls": 1,
+          "pack_ms": 8.990666829049587,
+          "model_ms": 42.66999987885356,
+          "unpack_ms": 8.411792106926441,
+          "rows": 2,
+          "width": 1
+        }
+      ],
+      "outer_tensor_operations": [
+        {
+          "phase": "decode",
+          "stage": "pack",
+          "operation": "pad",
+          "calls": 120,
+          "ms": 2.555414102971554,
+          "output_bytes": 64051200,
+          "zero_pad_calls": 60
+        },
+        {
+          "phase": "decode",
+          "stage": "pack",
+          "operation": "cat",
+          "calls": 120,
+          "ms": 5.93470549210906,
+          "output_bytes": 128102400,
+          "zero_pad_calls": 0
+        },
+        {
+          "phase": "decode",
+          "stage": "unpack",
+          "operation": "cat",
+          "calls": 240,
+          "ms": 6.06573885306716,
+          "output_bytes": 126812160,
+          "zero_pad_calls": 0
+        }
+      ]
+    },
+    {
+      "phases": [
+        "decode",
+        "decode"
+      ],
+      "prefill_tokens": 0,
+      "decode_tokens": 2,
+      "execute_ms": 55.245500057935715,
+      "cache_bytes_before": 63406080,
+      "cache_bytes_after": 63498240,
+      "forwards": [
+        {
+          "phase": "decode",
+          "calls": 1,
+          "pack_ms": 9.28120780736208,
+          "model_ms": 35.61666700989008,
+          "unpack_ms": 10.2698327973485,
+          "rows": 2,
+          "width": 1
+        }
+      ],
+      "outer_tensor_operations": [
+        {
+          "phase": "decode",
+          "stage": "pack",
+          "operation": "pad",
+          "calls": 120,
+          "ms": 2.5875428691506386,
+          "output_bytes": 64143360,
+          "zero_pad_calls": 60
+        },
+        {
+          "phase": "decode",
+          "stage": "pack",
+          "operation": "cat",
+          "calls": 120,
+          "ms": 6.184590980410576,
+          "output_bytes": 128286720,
+          "zero_pad_calls": 0
+        },
+        {
+          "phase": "decode",
+          "stage": "unpack",
+          "operation": "cat",
+          "calls": 240,
+          "ms": 6.277333479374647,
+          "output_bytes": 126996480,
+          "zero_pad_calls": 0
+        }
+      ]
+    },
+    {
+      "phases": [
+        "decode",
+        "decode"
+      ],
+      "prefill_tokens": 0,
+      "decode_tokens": 2,
+      "execute_ms": 65.34650037065148,
+      "cache_bytes_before": 63498240,
+      "cache_bytes_after": 63590400,
+      "forwards": [
+        {
+          "phase": "decode",
+          "calls": 1,
+          "pack_ms": 10.50270814448595,
+          "model_ms": 45.80066679045558,
+          "unpack_ms": 8.96825036033988,
+          "rows": 2,
+          "width": 1
+        }
+      ],
+      "outer_tensor_operations": [
+        {
+          "phase": "decode",
+          "stage": "pack",
+          "operation": "pad",
+          "calls": 120,
+          "ms": 2.958337776362896,
+          "output_bytes": 64235520,
+          "zero_pad_calls": 60
+        },
+        {
+          "phase": "decode",
+          "stage": "pack",
+          "operation": "cat",
+          "calls": 120,
+          "ms": 7.019251119345427,
+          "output_bytes": 128471040,
+          "zero_pad_calls": 0
+        },
+        {
+          "phase": "decode",
+          "stage": "unpack",
+          "operation": "cat",
+          "calls": 240,
+          "ms": 6.620877422392368,
+          "output_bytes": 127180800,
+          "zero_pad_calls": 0
+        }
+      ]
+    },
+    {
+      "phases": [
+        "decode",
+        "decode"
+      ],
+      "prefill_tokens": 0,
+      "decode_tokens": 2,
+      "execute_ms": 54.54233381897211,
+      "cache_bytes_before": 63590400,
+      "cache_bytes_after": 63682560,
+      "forwards": [
+        {
+          "phase": "decode",
+          "calls": 1,
+          "pack_ms": 10.193374939262867,
+          "model_ms": 36.627250257879496,
+          "unpack_ms": 7.645915728062391,
+          "rows": 2,
+          "width": 1
+        }
+      ],
+      "outer_tensor_operations": [
+        {
+          "phase": "decode",
+          "stage": "pack",
+          "operation": "pad",
+          "calls": 120,
+          "ms": 2.5359513238072395,
+          "output_bytes": 64327680,
+          "zero_pad_calls": 60
+        },
+        {
+          "phase": "decode",
+          "stage": "pack",
+          "operation": "cat",
+          "calls": 120,
+          "ms": 7.128961384296417,
+          "output_bytes": 128655360,
+          "zero_pad_calls": 0
+        },
+        {
+          "phase": "decode",
+          "stage": "unpack",
+          "operation": "cat",
+          "calls": 240,
+          "ms": 5.254549905657768,
+          "output_bytes": 127365120,
+          "zero_pad_calls": 0
+        }
+      ]
+    },
+    {
+      "phases": [
+        "decode",
+        "decode"
+      ],
+      "prefill_tokens": 0,
+      "decode_tokens": 2,
+      "execute_ms": 72.53637537360191,
+      "cache_bytes_before": 63682560,
+      "cache_bytes_after": 63774720,
+      "forwards": [
+        {
+          "phase": "decode",
+          "calls": 1,
+          "pack_ms": 9.119332768023014,
+          "model_ms": 53.7728751078248,
+          "unpack_ms": 9.570791851729155,
+          "rows": 2,
+          "width": 1
+        }
+      ],
+      "outer_tensor_operations": [
+        {
+          "phase": "decode",
+          "stage": "pack",
+          "operation": "pad",
+          "calls": 120,
+          "ms": 2.5437939912080765,
+          "output_bytes": 64419840,
+          "zero_pad_calls": 60
+        },
+        {
+          "phase": "decode",
+          "stage": "pack",
+          "operation": "cat",
+          "calls": 120,
+          "ms": 6.074707955121994,
+          "output_bytes": 128839680,
+          "zero_pad_calls": 0
+        },
+        {
+          "phase": "decode",
+          "stage": "unpack",
+          "operation": "cat",
+          "calls": 240,
+          "ms": 6.714245770126581,
+          "output_bytes": 127549440,
+          "zero_pad_calls": 0
+        }
+      ]
+    },
+    {
+      "phases": [
+        "decode",
+        "decode"
+      ],
+      "prefill_tokens": 0,
+      "decode_tokens": 2,
+      "execute_ms": 62.04041698947549,
+      "cache_bytes_before": 63774720,
+      "cache_bytes_after": 63866880,
+      "forwards": [
+        {
+          "phase": "decode",
+          "calls": 1,
+          "pack_ms": 10.060417000204325,
+          "model_ms": 43.03804226219654,
+          "unpack_ms": 8.868332952260971,
+          "rows": 2,
+          "width": 1
+        }
+      ],
+      "outer_tensor_operations": [
+        {
+          "phase": "decode",
+          "stage": "pack",
+          "operation": "pad",
+          "calls": 120,
+          "ms": 2.598132938146591,
+          "output_bytes": 64512000,
+          "zero_pad_calls": 60
+        },
+        {
+          "phase": "decode",
+          "stage": "pack",
+          "operation": "cat",
+          "calls": 120,
+          "ms": 6.955916527658701,
+          "output_bytes": 129024000,
+          "zero_pad_calls": 0
+        },
+        {
+          "phase": "decode",
+          "stage": "unpack",
+          "operation": "cat",
+          "calls": 240,
+          "ms": 6.665045861154795,
+          "output_bytes": 127733760,
+          "zero_pad_calls": 0
+        }
+      ]
+    },
+    {
+      "phases": [
+        "decode",
+        "decode"
+      ],
+      "prefill_tokens": 0,
+      "decode_tokens": 2,
+      "execute_ms": 54.02954062446952,
+      "cache_bytes_before": 63866880,
+      "cache_bytes_after": 63959040,
+      "forwards": [
+        {
+          "phase": "decode",
+          "calls": 1,
+          "pack_ms": 10.085625108331442,
+          "model_ms": 35.22095922380686,
+          "unpack_ms": 8.64883279427886,
+          "rows": 2,
+          "width": 1
+        }
+      ],
+      "outer_tensor_operations": [
+        {
+          "phase": "decode",
+          "stage": "pack",
+          "operation": "pad",
+          "calls": 120,
+          "ms": 2.606415655463934,
+          "output_bytes": 64604160,
+          "zero_pad_calls": 60
+        },
+        {
+          "phase": "decode",
+          "stage": "pack",
+          "operation": "cat",
+          "calls": 120,
+          "ms": 6.937921978533268,
+          "output_bytes": 129208320,
+          "zero_pad_calls": 0
+        },
+        {
+          "phase": "decode",
+          "stage": "unpack",
+          "operation": "cat",
+          "calls": 240,
+          "ms": 6.119496654719114,
+          "output_bytes": 127918080,
+          "zero_pad_calls": 0
+        }
+      ]
+    },
+    {
+      "phases": [
+        "decode",
+        "decode"
+      ],
+      "prefill_tokens": 0,
+      "decode_tokens": 2,
+      "execute_ms": 61.88275013118982,
+      "cache_bytes_before": 63959040,
+      "cache_bytes_after": 64051200,
+      "forwards": [
+        {
+          "phase": "decode",
+          "calls": 1,
+          "pack_ms": 10.111917275935411,
+          "model_ms": 43.43762481585145,
+          "unpack_ms": 8.258874993771315,
+          "rows": 2,
+          "width": 1
+        }
+      ],
+      "outer_tensor_operations": [
+        {
+          "phase": "decode",
+          "stage": "pack",
+          "operation": "pad",
+          "calls": 120,
+          "ms": 2.6001245714724064,
+          "output_bytes": 64696320,
+          "zero_pad_calls": 60
+        },
+        {
+          "phase": "decode",
+          "stage": "pack",
+          "operation": "cat",
+          "calls": 120,
+          "ms": 6.963665131479502,
+          "output_bytes": 129392640,
+          "zero_pad_calls": 0
+        },
+        {
+          "phase": "decode",
+          "stage": "unpack",
+          "operation": "cat",
+          "calls": 240,
+          "ms": 6.19562016800046,
+          "output_bytes": 128102400,
+          "zero_pad_calls": 0
+        }
+      ]
+    },
+    {
+      "phases": [
+        "decode",
+        "decode"
+      ],
+      "prefill_tokens": 0,
+      "decode_tokens": 2,
+      "execute_ms": 62.95154197141528,
+      "cache_bytes_before": 64051200,
+      "cache_bytes_after": 64143360,
+      "forwards": [
+        {
+          "phase": "decode",
+          "calls": 1,
+          "pack_ms": 9.532124735414982,
+          "model_ms": 44.31729204952717,
+          "unpack_ms": 9.028499945998192,
+          "rows": 2,
+          "width": 1
+        }
+      ],
+      "outer_tensor_operations": [
+        {
+          "phase": "decode",
+          "stage": "pack",
+          "operation": "pad",
+          "calls": 120,
+          "ms": 2.586287446320057,
+          "output_bytes": 64788480,
+          "zero_pad_calls": 60
+        },
+        {
+          "phase": "decode",
+          "stage": "pack",
+          "operation": "cat",
+          "calls": 120,
+          "ms": 6.445497274398804,
+          "output_bytes": 129576960,
+          "zero_pad_calls": 0
+        },
+        {
+          "phase": "decode",
+          "stage": "unpack",
+          "operation": "cat",
+          "calls": 240,
+          "ms": 6.5533011220395565,
+          "output_bytes": 128286720,
+          "zero_pad_calls": 0
+        }
+      ]
+    },
+    {
+      "phases": [
+        "decode",
+        "decode"
+      ],
+      "prefill_tokens": 0,
+      "decode_tokens": 2,
+      "execute_ms": 74.79058299213648,
+      "cache_bytes_before": 64143360,
+      "cache_bytes_after": 64235520,
+      "forwards": [
+        {
+          "phase": "decode",
+          "calls": 1,
+          "pack_ms": 9.408583864569664,
+          "model_ms": 55.428666062653065,
+          "unpack_ms": 9.878208860754967,
+          "rows": 2,
+          "width": 1
+        }
+      ],
+      "outer_tensor_operations": [
+        {
+          "phase": "decode",
+          "stage": "pack",
+          "operation": "pad",
+          "calls": 120,
+          "ms": 2.593089360743761,
+          "output_bytes": 64880640,
+          "zero_pad_calls": 60
+        },
+        {
+          "phase": "decode",
+          "stage": "pack",
+          "operation": "cat",
+          "calls": 120,
+          "ms": 6.314417347311974,
+          "output_bytes": 129761280,
+          "zero_pad_calls": 0
+        },
+        {
+          "phase": "decode",
+          "stage": "unpack",
+          "operation": "cat",
+          "calls": 240,
+          "ms": 7.074123714119196,
+          "output_bytes": 128471040,
+          "zero_pad_calls": 0
+        }
+      ]
+    },
+    {
+      "phases": [
+        "decode",
+        "decode"
+      ],
+      "prefill_tokens": 0,
+      "decode_tokens": 2,
+      "execute_ms": 0.06041675806045532,
+      "cache_bytes_before": 64235520,
+      "cache_bytes_after": 64235520,
+      "forwards": [],
+      "outer_tensor_operations": []
+    }
+  ],
+  "final_cache_bytes": 0,
+  "final_active_sequences": 0,
+  "model": "smollm2",
+  "variant": "batch",
+  "context": "history",
+  "repetition": 3,
+  "matches_reference_ids": true,
+  "breakdown": {
+    "phases": {
+      "prefill": {
+        "pack_ms": 10.800746269524097,
+        "model_ms": 2329.65779164806,
+        "unpack_ms": 11.308920104056597,
+        "forward_calls": 43,
+        "batched_calls": 1,
+        "outer_tensor_ms": 15.687970444560051,
+        "outer_tensor_output_bytes": 311500800,
+        "zero_pad_calls": 120,
+        "tensor_operations": [
+          {
+            "stage": "pack",
+            "operation": "pad",
+            "calls": 120,
+            "ms": 2.0498367957770824,
+            "output_bytes": 61931520,
+            "zero_pad_calls": 120
+          },
+          {
+            "stage": "pack",
+            "operation": "cat",
+            "calls": 120,
+            "ms": 6.718338001519442,
+            "output_bytes": 123863040,
+            "zero_pad_calls": 0
+          },
+          {
+            "stage": "unpack",
+            "operation": "pad",
+            "calls": 0,
+            "ms": 0,
+            "output_bytes": 0,
+            "zero_pad_calls": 0
+          },
+          {
+            "stage": "unpack",
+            "operation": "cat",
+            "calls": 240,
+            "ms": 6.919795647263527,
+            "output_bytes": 125706240,
+            "zero_pad_calls": 0
+          }
+        ]
+      },
+      "decode": {
+        "pack_ms": 142.25949998944998,
+        "model_ms": 680.989543441683,
+        "unpack_ms": 136.098041664809,
+        "forward_calls": 15,
+        "batched_calls": 15,
+        "outer_tensor_ms": 232.30526642873883,
+        "outer_tensor_output_bytes": 4798310400,
+        "zero_pad_calls": 900,
+        "tensor_operations": [
+          {
+            "stage": "pack",
+            "operation": "pad",
+            "calls": 1800,
+            "ms": 38.974710274487734,
+            "output_bytes": 963532800,
+            "zero_pad_calls": 900
+          },
+          {
+            "stage": "pack",
+            "operation": "cat",
+            "calls": 1800,
+            "ms": 95.43439233675599,
+            "output_bytes": 1927065600,
+            "zero_pad_calls": 0
+          },
+          {
+            "stage": "unpack",
+            "operation": "pad",
+            "calls": 0,
+            "ms": 0,
+            "output_bytes": 0,
+            "zero_pad_calls": 0
+          },
+          {
+            "stage": "unpack",
+            "operation": "cat",
+            "calls": 3600,
+            "ms": 97.89616381749511,
+            "output_bytes": 1907712000,
+            "zero_pad_calls": 0
+          }
+        ]
+      }
+    },
+    "remaining_execute_ms": 2.949461340904236
+  }
+}

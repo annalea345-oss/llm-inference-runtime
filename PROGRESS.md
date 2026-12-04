@@ -1278,3 +1278,69 @@ prefill plus shared decode is a candidate, not an implemented or proven faster
 policy. This study tests integration/performance on small scripted fixtures;
 factual accuracy, generated-code quality, many-client traffic and other backends
 remain separate questions.
+
+## 2026-12-04 — History processing and cache-copy diagnostics
+
+- Started from merged varied-chat main (`0ef58a4`). Added offline diagnostics,
+  controls, storage checks and documentation without changing inference source,
+  scheduler behavior, models, API/clients, or eager/unbatched startup defaults.
+- Uses the previous coding/explanation and scripted-history inputs with equal
+  16-token output caps, real round-robin budget-32 planning, SDPA, CPU float32,
+  two Torch threads, and both existing checkpoints. Two requests are available
+  together in one worker; this is not HTTP timing or async-dispatch/admission work.
+- Completed **36 instrumented pairs plus 36 uninstrumented controls** across
+  three modes, two contexts, two models and three repetitions. Modes rotate;
+  context/control order alternates. Each loaded mode gets an excluded short-pair
+  warmup. All **144 sequence executions / 2,304 emitted tokens** match independent
+  direct greedy token IDs. All measured pairs finish with zero active sequences
+  and owned KV bytes. The direct loop makes no logical admission reservations.
+- Temporarily wraps actual model/batch-forward boundaries to attribute model,
+  pre-model pack, post-model unpack and remaining executor time by actual request
+  phase. Captures outer Python pad/cat calls, including cache conversion outside
+  the model. Operation times are subsets of pack/unpack; model-internal KV updates
+  remain in model time. Hooks collect only on the owning worker and restore
+  originals/preexisting overrides in `finally`, including injected failures.
+- Instrumented and control medians differ: probe/control ratios across groups
+  range 0.929–1.133, with broader individual paired variation. These diagnostics
+  expose costs, not a serving-speed improvement or a fixed overhead correction.
+  Host load/thermals are uncontrolled. Separately aggregated medians need not sum.
+- History prefill already has only **one shared call** out of 43 SmolLM2 or 42
+  Qwen instrumented batch/rowwise prefill calls. Most chunks consume the budget
+  individually. A blanket individual-prefill policy is not established as the
+  main remedy for this fixture.
+- Rowwise outer decode pack+unpack grows **41→287 ms** for short→history SmolLM2
+  and **30→166 ms** for Qwen. Captured history decode pad/cat times are roughly
+  237 ms and 132 ms respectively. Model decode remains another contributor:
+  rowwise versus unbatched history totals are 471 vs 410 ms (SmolLM2) and
+  1,106 vs 1,065 ms (Qwen). The probe does not isolate attention from projections.
+- Summed outer decode tensor-result sizes grow **0.348→4.469 GiB** for SmolLM2
+  and **0.192→2.156 GiB** for Qwen. These sum repeated/intermediate outputs over
+  many calls, not simultaneously resident memory, allocator peaks or measured
+  hardware traffic. Inputs are 51/47 vs 674/690 tokens for SmolLM2 and 49/47 vs
+  665/665 for Qwen; all measured outputs hit the same 16-token cap.
+- Inspected the installed Transformers 4.57.6 cache implementation and recorded
+  a separate tiny storage check on Torch 2.14.1. Zero-width padding returns distinct
+  storage with equal values. Legacy cache import also returns separate key/value
+  storage, making two cats with input sizes `[0,16]` in the one-layer check.
+  Our cache imports therefore add materialization after assembly/splitting; this
+  finding is specific to the installed code, not a general library diagnosis.
+- **591 Python tests passed**, including nine new probe cases: both architectures
+  and all modes, independent IDs, span/operation consistency, exact restoration
+  of preexisting overrides on failure, cross-thread/model-internal exclusions,
+  and equal output-cap inputs. Syntax/whitespace/source checks passed. Runtime
+  source is unchanged from merged main; all 10/11 checkpoint hashes match the
+  prior study. No model/dependency download, Android build or HTTP server launch.
+- Added [HISTORY_COSTS.md](HISTORY_COSTS.md), profiling/storage-check scripts and
+  probe tests; updated the roadmap/chat-workload guide; recorded full inputs,
+  controls, operation counts/bytes/times, phase summaries, direct references,
+  allocation observations, hashes and verification in
+  [benchmarks/history-costs](benchmarks/history-costs/README.md). Earlier datasets,
+  models, client/IDE files and untracked `error.log` are preserved.
+
+The next measured implementation target is copy-aware cache construction: skip
+zero-width padding copies and avoid re-import materialization when tensors are
+already owned. Keep compact independent per-request storage and the shared-forward
+cancellation barrier; do not retain views into another row's batched allocation.
+That change still needs reference/storage/lifecycle tests and a repeated HTTP chat
+comparison before any speed claim or default promotion. No such optimization is
+implemented in this diagnostic phase.
